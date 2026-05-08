@@ -1,0 +1,23 @@
+# Large source data
+*.sav
+auto.csv
+*.xlsx
+
+# Generated analysis outputs
+catboost_info/
+parsed_output/
+deposit_package/
+*_files/
+*.html
+*.pptx
+
+# Local caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

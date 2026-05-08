@@ -1,0 +1,22 @@
+---
+title: "KWCS QC 제안발표"
+lang: ko
+format:
+  revealjs:
+    theme: [default]
+    slide-number: true
+    chalkboard: false
+    controls: true
+    progress: true
+    center: false
+    transition: slide
+    incremental: false
+    width: 1600
+    height: 900
+    margin: 0.04
+    smaller: false
+execute:
+  echo: false
+---
+
+{{< include KWCS_제안발표.md >}}
