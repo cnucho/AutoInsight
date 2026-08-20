@@ -1,0 +1,24 @@
+phrase_id,behavior_id,phrase_name,phrase_name_ko,phrase_type,source_context,active_flag,notes
+phrase_ext_0001,aware_of,knows this model,knows this model,normalized_phrase,guide,1,Awareness wording.
+phrase_ext_0002,unaware_of,never heard of it,never heard of it,normalized_phrase,guide,1,Awareness gap wording.
+phrase_ext_0003,first_choice,first choice,first choice,normalized_phrase,survey,1,Ranked shortlist wording.
+phrase_ext_0004,second_choice,second choice,second choice,normalized_phrase,survey,1,Backup choice wording.
+phrase_ext_0005,cross_shopping,comparing with,comparing with,normalized_phrase,guide,1,Comparison wording.
+phrase_ext_0006,requested_quote,requested a quote,requested a quote,normalized_phrase,sales,1,Quote lead signal.
+phrase_ext_0007,visited_dealer,visited a showroom,visited a showroom,normalized_phrase,sales,1,Dealer visit signal.
+phrase_ext_0008,booked_consultation,booked a consultation,booked a consultation,normalized_phrase,sales,1,Appointment signal.
+phrase_ext_0009,cold_lead,just browsing,just browsing,normalized_phrase,guide,1,Low urgency signal.
+phrase_ext_0010,warm_lead,seriously considering,seriously considering,normalized_phrase,guide,1,Moderate urgency signal.
+phrase_ext_0011,hot_lead,ready to buy soon,ready to buy soon,normalized_phrase,guide,1,High urgency signal.
+phrase_ext_0012,loyal_to_current_brand,want to stay with the same brand,want to stay with the same brand,normalized_phrase,guide,1,Retention wording.
+phrase_ext_0013,open_to_switch,open to other brands,open to other brands,normalized_phrase,guide,1,Conquest wording.
+phrase_ext_0014,intends_to_switch,want to switch brands,want to switch brands,normalized_phrase,guide,1,Switching wording.
+phrase_ext_0015,postponed_purchase,postponed buying,postponed buying,normalized_phrase,survey,1,Delayed purchase wording.
+phrase_ext_0016,budget_blocked,too expensive right now,too expensive right now,normalized_phrase,guide,1,Budget barrier wording.
+phrase_ext_0017,charging_blocked,charging is difficult,charging is difficult,normalized_phrase,guide,1,EV barrier wording.
+phrase_ext_0018,service_network_blocked,service network worries me,service network worries me,normalized_phrase,guide,1,Service barrier wording.
+phrase_ext_0019,requested_financing,checked financing terms,checked financing terms,normalized_phrase,sales,1,Finance signal.
+phrase_ext_0020,lease_interest,interested in leasing,interested in leasing,normalized_phrase,sales,1,Lease interest.
+phrase_ext_0021,accepts_recommendation,that works for me,that works for me,normalized_phrase,conversation,1,Guide acceptance.
+phrase_ext_0022,asks_for_alternative,show me another option,show me another option,normalized_phrase,conversation,1,Guide alternative request.
+phrase_ext_0023,rejects_recommendation,not what I want,not what I want,normalized_phrase,conversation,1,Guide rejection.

@@ -1,0 +1,13 @@
+phrase_id,behavior_id,phrase_name,phrase_name_ko,phrase_type,source_context,active_flag,notes
+phrase_0001,owns_currently,currently owns,현재 보유,normalized_phrase,general,1,Canonical English phrase
+phrase_0002,owns_since_before_current_year,owned before this year,작년 이전부터 보유,normalized_phrase,general,1,Longitudinal ownership wording
+phrase_0003,newly_acquired_current_year,new owner this year,올해 신규보유,normalized_phrase,general,1,Newly owned this year
+phrase_0004,purchased_this_year,purchased this year,금년중 구매,normalized_phrase,survey,1,Observed purchase event
+phrase_0005,purchased_within_last_12m,purchased in the last 12 months,최근 12개월 구매,normalized_phrase,survey,1,Rolling window phrasing
+phrase_0006,wants_to_purchase,wants to buy,구매하고 싶다,normalized_phrase,survey,1,Broad desire phrasing
+phrase_0007,plans_to_purchase_within_1y,plans to buy within one year,1년 이내 구매계획,normalized_phrase,survey,1,Core near-term plan wording
+phrase_0008,plans_to_purchase_within_3m,plans to buy soon,곧 구매 예정,normalized_phrase,survey,1,Near conversion wording
+phrase_0009,actively_considering,actively considering,적극 고려중,normalized_phrase,survey,1,Mid-funnel phrase
+phrase_0010,benchmarking,on the shortlist,비교대상에 있음,normalized_phrase,survey,1,Comparison set wording
+phrase_0011,test_drive_experience,test drove,시승했다,normalized_phrase,survey,1,Event phrase
+phrase_0012,ruled_out,ruled out,배제했다,normalized_phrase,survey,1,Negative consideration phrase

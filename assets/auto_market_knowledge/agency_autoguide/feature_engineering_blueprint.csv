@@ -1,0 +1,17 @@
+feature_id,source_layer,raw_input,canonical_output,model_use,agent_use,transformation,validation_rule
+intent_near_term_flag,behavior,Q1901,plans_to_purchase_within_1y,purchase_conversion_model,lead_temperature,Map intent codes 1/2 to 1 and code 3 to 0 when definitions match.,Verify survey-year wording before reuse.
+actual_purchase_next1_flag,behavior,B_next1,purchased_next_year,purchase_conversion_label,ground_truth,Link respondent-year to next-year purchase indicator.,Requires stable respondent id and year.
+actual_brand_next1,object,brand_next1,brand_id,brand_prediction_label,brand_outcome,Map observed next-year brand code to canonical brand_id where label map exists.,Keep unmapped codes as OTHER until resolved.
+planned_brand_1,object,Q190201,brand_id,brand_prediction_feature,shortlist_context,Map first planned brand to canonical brand_id.,Preserve raw code and label.
+planned_brand_2,object,Q191101,brand_id,brand_prediction_feature,shortlist_context,Map second planned brand to canonical brand_id.,Preserve raw code and label.
+planned_vehicle_class,object,Q190202,segment,purchase_conversion_feature,needs_probe,Map intended vehicle class to model segment/body_type where possible.,Do not force model-level match from broad class.
+intended_luxury_flag,object,Q190210|Q191110,luxury_flag,premium_conversion_feature,premium_interest,Flag luxury/public intent from primary and secondary plan fields.,Check year-specific labels.
+current_brand,object,Q01010101,brand_id,retention_feature,current_ownership_context,Map current owned brand code to canonical brand_id.,May be missing for non-owners.
+current_import_flag,object,Q01010108,domestic_import_flag,premium_conversion_feature,ownership_context,Map current vehicle domestic/import status.,Validate code direction by year.
+current_luxury_flag,object,Q01010110,luxury_flag,premium_conversion_feature,ownership_context,Map current vehicle public/luxury status.,Validate code direction by year.
+age_band,actor,DEMO02,age_band,segmentation_feature,profile_slot,Map demo age code to actor age_band taxonomy.,Use aggregate/reporting safeguards.
+gender,actor,DEMO01,gender,segmentation_feature,profile_slot,Map demo gender code to actor gender taxonomy.,Use only where analysis policy allows.
+household_income_band,actor,DEMO08|DQ08,household_income_band,affordability_feature,budget_proxy_internal,Map income variables to household_income_band.,Prefer explicit budget in autoguide UI.
+region_macro,actor,DEMO04,region_macro,regional_feature,local_context,Map geography code to macro region.,Do not expose exact location unless supplied.
+parking_charging_feasibility,actor,derived_or_future_survey,parking_charging_feasibility,ev_propensity_feature,ev_feasibility_slot,Derive from housing and charging access questions when available.,Mark unknown when not measured.
+digital_research_intensity,actor,derived_or_future_survey,digital_research_intensity,media_feature,detail_level,Derive from information-channel and comparison-search items.,Do not infer from browsing behavior without consent.

@@ -1,0 +1,59 @@
+value_id,attribute_id,parent_value_id,value_name,value_name_ko,value_type,sort_order,active_flag,notes
+age_20s,age_band,,20s,20대,ordered_band,1,1,Young adult
+age_30s,age_band,,30s,30대,ordered_band,2,1,Prime household formation stage
+age_40s,age_band,,40s,40대,ordered_band,3,1,Family and upgrade demand
+age_50s,age_band,,50s,50대,ordered_band,4,1,Premium and replacement demand
+age_60_plus,age_band,,60+,60대 이상,ordered_band,5,1,Retirement and comfort orientation
+region_seoul_capital,region_macro,,Seoul Capital Area,수도권,geo_cluster,1,1,Seoul Gyeonggi Incheon
+region_yeongnam,region_macro,,Yeongnam,영남권,geo_cluster,2,1,Southeast macro region
+region_honam,region_macro,,Honam,호남권,geo_cluster,3,1,Southwest macro region
+region_chungcheong,region_macro,,Chungcheong,충청권,geo_cluster,4,1,Central macro region
+region_gangwon_jeju,region_macro,,Gangwon and Jeju,강원 제주권,geo_cluster,5,1,Smaller but distinct geography
+residence_metro,residence_area_type,,Metro,대도시권,group,1,1,Parent urban cluster
+residence_metro_core,residence_area_type,residence_metro,Metro Core,대도시 중심,leaf,2,1,Dense urban core
+residence_metro_suburb,residence_area_type,residence_metro,Metro Suburb,대도시 외곽,leaf,3,1,Suburban living pattern
+residence_regional_city,residence_area_type,,Regional City,지방도시,leaf,4,1,Regional city context
+residence_rural,residence_area_type,,Rural,군읍면,leaf,5,1,Rural context
+housing_apartment,housing_type,,Apartment,아파트,leaf,1,1,High-rise apartment
+housing_officetel,housing_type,,Officetel,오피스텔,leaf,2,1,Small urban multi-use housing
+housing_detached,housing_type,,Detached House,단독주택,leaf,3,1,Detached residence
+housing_row_house,housing_type,,Row House,연립다세대,leaf,4,1,Low-rise multi-family housing
+income_under_40,household_income_band,,Under 40M KRW,4천만원 미만,ordered_band,1,1,Entry affordability band
+income_40_60,household_income_band,,40M-60M KRW,4천만-6천만원,ordered_band,2,1,Lower middle band
+income_60_80,household_income_band,,60M-80M KRW,6천만-8천만원,ordered_band,3,1,Middle band
+income_80_120,household_income_band,,80M-120M KRW,8천만-1.2억원,ordered_band,4,1,Upper middle band
+income_120_plus,household_income_band,,120M+ KRW,1.2억원 이상,ordered_band,5,1,High income band
+children_none,children_presence,,No Children,자녀 없음,leaf,1,1,No child in household
+children_preschool,children_presence,,Preschool Child,미취학 자녀,leaf,2,1,Young child at home
+children_school,children_presence,,School-age Child,학령기 자녀,leaf,3,1,School-age child at home
+children_adult,children_presence,,Adult Child,성인 자녀,leaf,4,1,Adult child in household
+purchase_sole,purchase_role,,Sole Decider,본인 단독결정,leaf,1,1,Primary decision maker
+purchase_joint,purchase_role,,Joint Decider,공동결정,leaf,2,1,Joint household decision
+purchase_influencer,purchase_role,,Influencer,영향자,leaf,3,1,Influence but not final decider
+ownership_non_owner,ownership_stage,,Non-owner,비보유,leaf,1,1,Does not currently own a car
+ownership_first,ownership_stage,,First Car Owner,첫차 보유,leaf,2,1,First-car phase
+ownership_replacement,ownership_stage,,Replacement Owner,대체구매 보유자,leaf,3,1,Likely replacement cycle
+ownership_multi,ownership_stage,,Multi-car Owner,복수차량 보유자,leaf,4,1,Multi-car household
+usage_commuting,main_usage_context,,Commuting,출퇴근,leaf,1,1,Primary commute usage
+usage_family,main_usage_context,,Family Leisure,가족여가,leaf,2,1,Family and weekend usage
+usage_business,main_usage_context,,Business,업무용,leaf,3,1,Business duty usage
+usage_executive,main_usage_context,,Executive Transport,의전 및 임원용,leaf,4,1,Executive transport use case
+charging_ready,parking_charging_feasibility,,Home Charging Ready,자택충전 가능,leaf,1,1,High EV readiness
+charging_shared_limited,parking_charging_feasibility,,Shared Parking Limited,공동주차 충전제약,leaf,2,1,Apartment charging friction
+charging_public_only,parking_charging_feasibility,,Public Only,공공충전 의존,leaf,3,1,Low practical readiness
+brand_loyal,brand_openness,,Loyal,충성,leaf,1,1,Prefers same or very narrow brands
+brand_selective,brand_openness,,Selective,선별개방,leaf,2,1,Considers a few brands
+brand_open,brand_openness,,Open,광범위개방,leaf,3,1,Considers many brands
+powertrain_ice,powertrain_readiness,,ICE Preferring,내연기관 선호,leaf,1,1,Prefers ICE
+powertrain_hybrid,powertrain_readiness,,Hybrid Accepting,하이브리드 수용,leaf,2,1,Hybrid transition state
+powertrain_ev,powertrain_readiness,,EV Ready,전기차 준비,leaf,3,1,Ready for EV adoption
+price_high,price_sensitivity,,High Price Sensitivity,고가격민감,leaf,1,1,Discount and subsidy sensitive
+price_mid,price_sensitivity,,Medium Price Sensitivity,중가격민감,leaf,2,1,Moderate sensitivity
+price_low,price_sensitivity,,Low Price Sensitivity,저가격민감,leaf,3,1,Less price constrained
+research_light,digital_research_intensity,,Light,낮음,leaf,1,1,Limited digital research
+research_medium,digital_research_intensity,,Medium,중간,leaf,2,1,Moderate digital research
+research_heavy,digital_research_intensity,,Heavy,높음,leaf,3,1,Heavy digital research
+psy_mbti_family_guardian,psychographic_type,,Family Guardian,가족안전 중시형,persona,1,1,Practical safety-first profile
+psy_mbti_status_progressor,psychographic_type,,Status Progressor,지위상승 지향형,persona,2,1,Prestige and brand-driven profile
+psy_mbti_tech_explorer,psychographic_type,,Tech Explorer,기술탐색형,persona,3,1,Interested in EV software and features
+psy_mbti_value_seeker,psychographic_type,,Value Seeker,가성비추구형,persona,4,1,Value and total cost focused

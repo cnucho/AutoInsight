@@ -1,0 +1,11 @@
+pattern_id,actor_signal,behavior_id,object_signal,guide_interpretation,agency_interpretation,next_best_action,evidence_requirement
+abo_0001,family_with_young_children,plans_to_purchase_within_1y,family_use_flag=1|seat_count>=6,Family-upgrade intent.,Family SUV MPV campaign cell.,Ask seating cargo parking budget.,Need family stage or child presence.
+abo_0002,ev_ready,actively_considering,ev_flag=1,EV shortlist is plausible.,EV adoption campaign cell.,Ask charging access daily distance budget.,Need charging feasibility.
+abo_0003,price_high,budget_blocked,price_band=entry_value|mainstream_compact,Budget barrier path.,Offer and value campaign cell.,Show total-cost and trim tradeoffs.,Need explicit budget or price barrier evidence.
+abo_0004,brand_open,cross_shopping,competitor_models not empty,Active cross-shopper.,Conquest content cell.,Show comparison by chosen criteria.,Need shortlist models.
+abo_0005,origin_import_pref,plans_to_purchase_within_1y,domestic_import_flag=import,Import-oriented near-term intender.,Import premium or import mainstream target.,Ask service priority and ownership cost tolerance.,Avoid import equals premium assumption.
+abo_0006,current_dissatisfied,intends_to_switch,brand_id known,Switching opportunity.,Conquest or retention risk cell.,Ask current pain point then compare fixes.,Separate product pain from dealer pain.
+abo_0007,service_high,service_network_blocked,service_network_tier=limited,Service concern barrier.,Dealer/service reassurance cell.,Surface service network evidence or alternatives.,Need current network evidence.
+abo_0008,confidence_decided,requested_quote,first_choice,Late-stage purchase path.,Sales handoff cell.,Confirm fit and route to quote/dealer.,Do not add unnecessary options.
+abo_0009,confidence_confused,asks_for_alternative,model_master,Needs criteria simplification.,Education content cell.,Ask top two tradeoffs and narrow choices.,Avoid too many recommendations.
+abo_0010,tech_high,benchmarking,adas_level=high|ev_flag=1,Tech-forward benchmarker.,Tech message test cell.,Compare tech features by trim.,Feature availability requires trim data.

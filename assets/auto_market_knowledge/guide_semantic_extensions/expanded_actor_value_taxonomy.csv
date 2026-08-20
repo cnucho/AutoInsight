@@ -1,0 +1,113 @@
+value_id,attribute_id,parent_value_id,value_name,value_name_ko,value_type,sort_order,active_flag,notes
+age_20s,age_band,,20s,20대,ordered_band,1,1,Young adult
+age_30s,age_band,,30s,30대,ordered_band,2,1,Prime household formation stage
+age_40s,age_band,,40s,40대,ordered_band,3,1,Family and upgrade demand
+age_50s,age_band,,50s,50대,ordered_band,4,1,Premium and replacement demand
+age_60_plus,age_band,,60+,60대 이상,ordered_band,5,1,Retirement and comfort orientation
+region_seoul_capital,region_macro,,Seoul Capital Area,수도권,geo_cluster,1,1,Seoul Gyeonggi Incheon
+region_yeongnam,region_macro,,Yeongnam,영남권,geo_cluster,2,1,Southeast macro region
+region_honam,region_macro,,Honam,호남권,geo_cluster,3,1,Southwest macro region
+region_chungcheong,region_macro,,Chungcheong,충청권,geo_cluster,4,1,Central macro region
+region_gangwon_jeju,region_macro,,Gangwon and Jeju,강원 제주권,geo_cluster,5,1,Smaller but distinct geography
+residence_metro,residence_area_type,,Metro,대도시권,group,1,1,Parent urban cluster
+residence_metro_core,residence_area_type,residence_metro,Metro Core,대도시 중심,leaf,2,1,Dense urban core
+residence_metro_suburb,residence_area_type,residence_metro,Metro Suburb,대도시 외곽,leaf,3,1,Suburban living pattern
+residence_regional_city,residence_area_type,,Regional City,지방도시,leaf,4,1,Regional city context
+residence_rural,residence_area_type,,Rural,군읍면,leaf,5,1,Rural context
+housing_apartment,housing_type,,Apartment,아파트,leaf,1,1,High-rise apartment
+housing_officetel,housing_type,,Officetel,오피스텔,leaf,2,1,Small urban multi-use housing
+housing_detached,housing_type,,Detached House,단독주택,leaf,3,1,Detached residence
+housing_row_house,housing_type,,Row House,연립다세대,leaf,4,1,Low-rise multi-family housing
+income_under_40,household_income_band,,Under 40M KRW,4천만원 미만,ordered_band,1,1,Entry affordability band
+income_40_60,household_income_band,,40M-60M KRW,4천만-6천만원,ordered_band,2,1,Lower middle band
+income_60_80,household_income_band,,60M-80M KRW,6천만-8천만원,ordered_band,3,1,Middle band
+income_80_120,household_income_band,,80M-120M KRW,8천만-1.2억원,ordered_band,4,1,Upper middle band
+income_120_plus,household_income_band,,120M+ KRW,1.2억원 이상,ordered_band,5,1,High income band
+children_none,children_presence,,No Children,자녀 없음,leaf,1,1,No child in household
+children_preschool,children_presence,,Preschool Child,미취학 자녀,leaf,2,1,Young child at home
+children_school,children_presence,,School-age Child,학령기 자녀,leaf,3,1,School-age child at home
+children_adult,children_presence,,Adult Child,성인 자녀,leaf,4,1,Adult child in household
+purchase_sole,purchase_role,,Sole Decider,본인 단독결정,leaf,1,1,Primary decision maker
+purchase_joint,purchase_role,,Joint Decider,공동결정,leaf,2,1,Joint household decision
+purchase_influencer,purchase_role,,Influencer,영향자,leaf,3,1,Influence but not final decider
+ownership_non_owner,ownership_stage,,Non-owner,비보유,leaf,1,1,Does not currently own a car
+ownership_first,ownership_stage,,First Car Owner,첫차 보유,leaf,2,1,First-car phase
+ownership_replacement,ownership_stage,,Replacement Owner,대체구매 보유자,leaf,3,1,Likely replacement cycle
+ownership_multi,ownership_stage,,Multi-car Owner,복수차량 보유자,leaf,4,1,Multi-car household
+usage_commuting,main_usage_context,,Commuting,출퇴근,leaf,1,1,Primary commute usage
+usage_family,main_usage_context,,Family Leisure,가족여가,leaf,2,1,Family and weekend usage
+usage_business,main_usage_context,,Business,업무용,leaf,3,1,Business duty usage
+usage_executive,main_usage_context,,Executive Transport,의전 및 임원용,leaf,4,1,Executive transport use case
+charging_ready,parking_charging_feasibility,,Home Charging Ready,자택충전 가능,leaf,1,1,High EV readiness
+charging_shared_limited,parking_charging_feasibility,,Shared Parking Limited,공동주차 충전제약,leaf,2,1,Apartment charging friction
+charging_public_only,parking_charging_feasibility,,Public Only,공공충전 의존,leaf,3,1,Low practical readiness
+brand_loyal,brand_openness,,Loyal,충성,leaf,1,1,Prefers same or very narrow brands
+brand_selective,brand_openness,,Selective,선별개방,leaf,2,1,Considers a few brands
+brand_open,brand_openness,,Open,광범위개방,leaf,3,1,Considers many brands
+powertrain_ice,powertrain_readiness,,ICE Preferring,내연기관 선호,leaf,1,1,Prefers ICE
+powertrain_hybrid,powertrain_readiness,,Hybrid Accepting,하이브리드 수용,leaf,2,1,Hybrid transition state
+powertrain_ev,powertrain_readiness,,EV Ready,전기차 준비,leaf,3,1,Ready for EV adoption
+price_high,price_sensitivity,,High Price Sensitivity,고가격민감,leaf,1,1,Discount and subsidy sensitive
+price_mid,price_sensitivity,,Medium Price Sensitivity,중가격민감,leaf,2,1,Moderate sensitivity
+price_low,price_sensitivity,,Low Price Sensitivity,저가격민감,leaf,3,1,Less price constrained
+research_light,digital_research_intensity,,Light,낮음,leaf,1,1,Limited digital research
+research_medium,digital_research_intensity,,Medium,중간,leaf,2,1,Moderate digital research
+research_heavy,digital_research_intensity,,Heavy,높음,leaf,3,1,Heavy digital research
+psy_mbti_family_guardian,psychographic_type,,Family Guardian,가족안전 중시형,persona,1,1,Practical safety-first profile
+psy_mbti_status_progressor,psychographic_type,,Status Progressor,지위상승 지향형,persona,2,1,Prestige and brand-driven profile
+psy_mbti_tech_explorer,psychographic_type,,Tech Explorer,기술탐색형,persona,3,1,Interested in EV software and features
+psy_mbti_value_seeker,psychographic_type,,Value Seeker,가성비추구형,persona,4,1,Value and total cost focused
+budget_under_30m,budget_band,,Under 30M KRW,Under 30M KRW,ordered_band,1,1,Entry budget band.
+budget_30_50m,budget_band,,30M-50M KRW,30M-50M KRW,ordered_band,2,1,Mainstream compact to family band.
+budget_50_80m,budget_band,,50M-80M KRW,50M-80M KRW,ordered_band,3,1,Upper mainstream and entry premium band.
+budget_80_120m,budget_band,,80M-120M KRW,80M-120M KRW,ordered_band,4,1,Premium band.
+budget_120m_plus,budget_band,,120M+ KRW,120M+ KRW,ordered_band,5,1,High premium band.
+finance_cash,financing_preference,,Cash,Cash,leaf,1,1,Cash purchase preference.
+finance_loan,financing_preference,,Loan,Loan,leaf,2,1,Loan finance preference.
+finance_lease,financing_preference,,Lease,Lease,leaf,3,1,Lease preference.
+finance_installment,financing_preference,,Installment,Installment,leaf,4,1,Installment preference.
+finance_undecided,financing_preference,,Undecided,Undecided,leaf,5,1,Financing not decided.
+payment_low,monthly_payment_tolerance,,Low Monthly Payment,Low Monthly Payment,ordered_band,1,1,Payment-sensitive range.
+payment_mid,monthly_payment_tolerance,,Middle Monthly Payment,Middle Monthly Payment,ordered_band,2,1,Moderate payment tolerance.
+payment_high,monthly_payment_tolerance,,High Monthly Payment,High Monthly Payment,ordered_band,3,1,High payment tolerance.
+total_cost_high,total_cost_sensitivity,,High Total Cost Sensitivity,High Total Cost Sensitivity,leaf,1,1,TCO is a major constraint.
+total_cost_medium,total_cost_sensitivity,,Medium Total Cost Sensitivity,Medium Total Cost Sensitivity,leaf,2,1,TCO is relevant but not dominant.
+total_cost_low,total_cost_sensitivity,,Low Total Cost Sensitivity,Low Total Cost Sensitivity,leaf,3,1,Less constrained by TCO.
+cycle_early_research,replacement_cycle_stage,,Early Research,Early Research,leaf,1,1,Browsing and learning stage.
+cycle_active_replacement,replacement_cycle_stage,,Active Replacement,Active Replacement,leaf,2,1,Comparing shortlists and prices.
+cycle_urgent_replacement,replacement_cycle_stage,,Urgent Replacement,Urgent Replacement,leaf,3,1,Needs decision soon.
+cycle_postponed,replacement_cycle_stage,,Postponed Replacement,Postponed Replacement,leaf,4,1,Delayed due to budget timing or uncertainty.
+current_satisfied,current_vehicle_satisfaction,,Satisfied,Satisfied,leaf,1,1,Current vehicle is acceptable.
+current_neutral,current_vehicle_satisfaction,,Neutral,Neutral,leaf,2,1,No strong current pain.
+current_dissatisfied,current_vehicle_satisfaction,,Dissatisfied,Dissatisfied,leaf,3,1,Replacement or switch trigger.
+current_pain_point_specific,current_vehicle_satisfaction,,Specific Pain Point,Specific Pain Point,leaf,4,1,Ask the pain point.
+trade_ready,trade_in_readiness,,Trade-in Ready,Trade-in Ready,leaf,1,1,Can proceed to valuation.
+trade_needs_valuation,trade_in_readiness,,Needs Valuation,Needs Valuation,leaf,2,1,Needs estimate first.
+trade_not_ready,trade_in_readiness,,Not Ready,Not Ready,leaf,3,1,Not yet prepared to sell.
+urgency_0_3m,decision_urgency,,Urgent 0-3M,Urgent 0-3M,ordered_band,1,1,Hot decision window.
+urgency_3_6m,decision_urgency,,Soon 3-6M,Soon 3-6M,ordered_band,2,1,Near-term decision.
+urgency_this_year,decision_urgency,,This Year,This Year,ordered_band,3,1,Medium-term decision.
+urgency_later,decision_urgency,,Later,Later,ordered_band,4,1,Low urgency.
+confidence_decided,decision_confidence,,Decided,Decided,leaf,1,1,Recommendation should confirm and verify.
+confidence_leaning,decision_confidence,,Leaning,Leaning,leaf,2,1,Compare top alternatives.
+confidence_open,decision_confidence,,Open,Open,leaf,3,1,Explore options.
+confidence_confused,decision_confidence,,Confused,Confused,leaf,4,1,Simplify decision criteria.
+channel_dealer_visit,purchase_channel_preference,,Dealer Visit,Dealer Visit,leaf,1,1,Offline dealer route.
+channel_online_quote,purchase_channel_preference,,Online Quote,Online Quote,leaf,2,1,Online quote route.
+channel_phone_consult,purchase_channel_preference,,Phone Consultation,Phone Consultation,leaf,3,1,Phone consultation route.
+channel_app_self_service,purchase_channel_preference,,App Self Service,App Self Service,leaf,4,1,Self-service guide route.
+service_high,dealer_service_priority,,High Service Priority,High Service Priority,leaf,1,1,Dealer network is critical.
+service_medium,dealer_service_priority,,Medium Service Priority,Medium Service Priority,leaf,2,1,Service network is relevant.
+service_low,dealer_service_priority,,Low Service Priority,Low Service Priority,leaf,3,1,Service less important.
+safety_high,safety_priority,,High Safety Priority,High Safety Priority,leaf,1,1,Safety evidence needed.
+cargo_high,cargo_space_need,,High Cargo Need,High Cargo Need,leaf,1,1,Large storage need.
+seat_6_7,seating_need,,Six or Seven Seats,Six or Seven Seats,leaf,3,1,MPV or three-row SUV signal.
+seat_8_plus,seating_need,,Eight Plus Seats,Eight Plus Seats,leaf,4,1,Large MPV or van signal.
+tech_high,technology_priority,,High Technology Priority,High Technology Priority,leaf,1,1,Tech and ADAS matter.
+comfort_high,comfort_priority,,High Comfort Priority,High Comfort Priority,leaf,1,1,Comfort and quietness matter.
+origin_domestic_pref,brand_origin_preference,,Domestic Preference,Domestic Preference,leaf,1,1,Prefers domestic brands.
+origin_import_pref,brand_origin_preference,,Import Preference,Import Preference,leaf,2,1,Prefers import brands.
+origin_neutral,brand_origin_preference,,Origin Neutral,Origin Neutral,leaf,3,1,No origin bias.
+eco_high,environmental_orientation,,High Environmental Orientation,High Environmental Orientation,leaf,1,1,EV HEV openness.
+resale_high,resale_value_sensitivity,,High Resale Sensitivity,High Resale Sensitivity,leaf,1,1,Depreciation matters.
+maintenance_high,maintenance_cost_sensitivity,,High Maintenance Cost Sensitivity,High Maintenance Cost Sensitivity,leaf,1,1,Maintenance cost matters.

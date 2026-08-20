@@ -1,0 +1,307 @@
+{
+  "package_name": "auto_market_knowledge_assets",
+  "version": "0.3.0",
+  "generated_at": "2026-06-13T01:11:09+00:00",
+  "owner_repo": "AutoInsight",
+  "intended_apps": [
+    "agency",
+    "autoguide",
+    "automobile_purchase_prediction"
+  ],
+  "source_packages": [
+    "automobile_attribute_dictionary",
+    "consumer_market_actor_dictionary",
+    "consumer_market_behavior_ontology"
+  ],
+  "generated_layers": [
+    "reusable_ci_concepts",
+    "agency_autoguide"
+  ],
+  "counts": {
+    "automobile_attribute_dictionary": {
+      "brand_master": 18,
+      "model_master": 66,
+      "model_aliases": 57,
+      "trim_variant_map": 30
+    },
+    "consumer_market_actor_dictionary": {
+      "actor_attribute_master": 22,
+      "actor_value_taxonomy": 58
+    },
+    "consumer_market_behavior_ontology": {
+      "behavior_concept_master": 19,
+      "behavior_phrase_map": 12
+    },
+    "reusable_ci_concepts": 33,
+    "geusanca_concepts": 11,
+    "concept_crosswalk": 42,
+    "targeting_segments": 6,
+    "feature_blueprints": 16,
+    "dialogue_frames": 10,
+    "questionnaire_variable_maps": 22,
+    "tri_state_model": 3,
+    "public_use_app_fields": 18,
+    "model_strategy_blueprints": 3,
+    "temporal_constructs": 5,
+    "item_construct_memberships": 11,
+    "actor_attribute_extensions": 21,
+    "actor_value_extensions": 54,
+    "behavior_concept_extensions": 30,
+    "behavior_phrase_extensions": 23,
+    "actor_object_fit_rules": 15,
+    "behavior_object_action_patterns": 10,
+    "guide_slot_policy": 9
+  },
+  "validation": {
+    "status": "pass",
+    "issue_count": 0,
+    "issues": []
+  },
+  "files": [
+    {
+      "path": "agency_autoguide/autoguide_dialogue_frames.csv",
+      "bytes": 2792,
+      "sha256": "209b96359175cb8fbea3f0afd5cdf232ef6bcb938811cfdcba8e026ab5a76de5"
+    },
+    {
+      "path": "agency_autoguide/concept_crosswalk.csv",
+      "bytes": 5286,
+      "sha256": "100988f920e995004f83e60e047ae4688e9a50556f962fc124f59c17f3615990"
+    },
+    {
+      "path": "agency_autoguide/feature_engineering_blueprint.csv",
+      "bytes": 3050,
+      "sha256": "9a44c40561e923306c68fc0b9b684c79ea9d9c7fe617e12553ec47a3176484cf"
+    },
+    {
+      "path": "agency_autoguide/item_construct_membership_seed.csv",
+      "bytes": 1959,
+      "sha256": "42bc6eaa92b04c99487ac41baf3e04d52c2e1863945c4ff6e2beaf71dea51e05"
+    },
+    {
+      "path": "agency_autoguide/model_strategy_blueprint.csv",
+      "bytes": 1897,
+      "sha256": "7366bdfbf44b60f9768c17a3883b0ffcb268e92ff9d2ed2d535a9eab220fb826"
+    },
+    {
+      "path": "agency_autoguide/public_use_app_field_map.csv",
+      "bytes": 2217,
+      "sha256": "2eb624bf8cdf70de019f075f01a889cf65665ec3f6277fdab8c189bd85a11932"
+    },
+    {
+      "path": "agency_autoguide/questionnaire_variable_map_seed.csv",
+      "bytes": 2633,
+      "sha256": "8c3b90df1003694156cf702e0fb091010841115fa0f6a1e674c33b9cd3a8d2b7"
+    },
+    {
+      "path": "agency_autoguide/README.md",
+      "bytes": 2199,
+      "sha256": "2da79e410d2a72a8700d07dad77116d46af85db847b2d303b749fa8a8f824644"
+    },
+    {
+      "path": "agency_autoguide/targeting_segments.csv",
+      "bytes": 2783,
+      "sha256": "311262f83088190a436612a9cfe953be68fd75f38a2a2b9a6dd4ba5a49bc10c1"
+    },
+    {
+      "path": "agency_autoguide/temporal_construct_registry.csv",
+      "bytes": 1930,
+      "sha256": "748ec1ea596edb66b3614ef83b607fec7af4a7223ff23c6a2d44db7271542825"
+    },
+    {
+      "path": "agency_autoguide/tri_state_model.csv",
+      "bytes": 1279,
+      "sha256": "27a144405bbe119aa740de5472b38d7693e0937b48c3fcd5740eb53714656781"
+    },
+    {
+      "path": "agency_autoguide/validation_report.md",
+      "bytes": 1000,
+      "sha256": "9e1d79c1140bfaec17d23fba848b5174ed2571d07a3ce269842910da83865ef3"
+    },
+    {
+      "path": "automobile_attribute_dictionary/attribute_codebook.csv",
+      "bytes": 5415,
+      "sha256": "2aa7dbc1a5e07c9bb17049d7c55808299f742eaab73bee23a08af3b23cd52438"
+    },
+    {
+      "path": "automobile_attribute_dictionary/brand_master.csv",
+      "bytes": 1903,
+      "sha256": "18210ac11d6b02be3d14cc9fa432b03a5839da4b4b860b4d3b29929dfcc3b0a9"
+    },
+    {
+      "path": "automobile_attribute_dictionary/metadata.json",
+      "bytes": 604,
+      "sha256": "e8f5bbc8a597821b6d7b5a4b44abe9cbd856b6767d4bc62f69fd05e621af6012"
+    },
+    {
+      "path": "automobile_attribute_dictionary/model_aliases.csv",
+      "bytes": 4381,
+      "sha256": "25e396cd0a4124bb950e3917e3c5d64ab974fe864c5a7582ced4cf50c1e51670"
+    },
+    {
+      "path": "automobile_attribute_dictionary/model_master.csv",
+      "bytes": 18719,
+      "sha256": "a7b5d69fde2c2556c4f983a5aa7912259d0c94d7e29a73e5de602f67d4ef3256"
+    },
+    {
+      "path": "automobile_attribute_dictionary/README.md",
+      "bytes": 3047,
+      "sha256": "18f20cf71a7d93de0f0e20f0350392f688a9f9e01f9092b6480d280e5b6c2e27"
+    },
+    {
+      "path": "automobile_attribute_dictionary/schema.json",
+      "bytes": 2313,
+      "sha256": "4eaa1920c2cef1c3b9bd426ca69ff2507fa74f060d570a95d9a647c6c21e0b6e"
+    },
+    {
+      "path": "automobile_attribute_dictionary/trim_variant_map.csv",
+      "bytes": 4609,
+      "sha256": "d3a518da8a164ea65403c04554e0216a735f1663c4767015b2d905eedadf0ad6"
+    },
+    {
+      "path": "consumer_market_actor_dictionary/actor_attribute_master.csv",
+      "bytes": 4640,
+      "sha256": "f5df537eb1481ffdad5095c2541a818a66157a97a4a7ccd2d2221717299e9b82"
+    },
+    {
+      "path": "consumer_market_actor_dictionary/actor_value_taxonomy.csv",
+      "bytes": 5830,
+      "sha256": "11996d1adcf447defeb7aeb0b68e8891d3feb945e7f9928f1e5e0059996bc612"
+    },
+    {
+      "path": "consumer_market_actor_dictionary/attribute_codebook.csv",
+      "bytes": 1770,
+      "sha256": "d1c717ba737d89022d3c9afd1fecb058d65ab8cc5de84b49c9984eaeaf952ff0"
+    },
+    {
+      "path": "consumer_market_actor_dictionary/metadata.json",
+      "bytes": 571,
+      "sha256": "040285fdb210d49ef5d6d103a5cd94b81c03a0cf68d7603851fd428aca760891"
+    },
+    {
+      "path": "consumer_market_actor_dictionary/README.md",
+      "bytes": 1451,
+      "sha256": "df6e2b461d36c92b7586a12c7183930a76e8d029410839ee89fb2dfd6dc2f3e0"
+    },
+    {
+      "path": "consumer_market_actor_dictionary/schema.json",
+      "bytes": 729,
+      "sha256": "d5ec614d35188aa9d89f10221c713c4cf0ab37cccb6999948e3573f42845da6e"
+    },
+    {
+      "path": "consumer_market_behavior_ontology/attribute_codebook.csv",
+      "bytes": 1605,
+      "sha256": "28ce522a806afd07a97007a57ddb9ccd89ef15fa0097d64db75dc82423b58b86"
+    },
+    {
+      "path": "consumer_market_behavior_ontology/behavior_concept_master.csv",
+      "bytes": 3930,
+      "sha256": "00b735e81cf633f64c3960cd050b9658eed61038724c1dd7927e186767f385ce"
+    },
+    {
+      "path": "consumer_market_behavior_ontology/behavior_phrase_map.csv",
+      "bytes": 1581,
+      "sha256": "4ca894292fc1934dd02a94bbbc660f6bd81275f1ab8bc81a665e05fc477d50f6"
+    },
+    {
+      "path": "consumer_market_behavior_ontology/metadata.json",
+      "bytes": 579,
+      "sha256": "ade3f21745b8b8820048f8df50ac4d3780ff70ea1c0862d7898ae4ed98c5ed4b"
+    },
+    {
+      "path": "consumer_market_behavior_ontology/README.md",
+      "bytes": 1502,
+      "sha256": "24840489b16de97face07200eb32b3241ff5651146bca8f3b102702bde747bb3"
+    },
+    {
+      "path": "consumer_market_behavior_ontology/schema.json",
+      "bytes": 725,
+      "sha256": "637741f178140777be54d097c37b3949f82220a72fab3bdd09c03e5ba63abec6"
+    },
+    {
+      "path": "docs/automobile-attribute-dictionary.md",
+      "bytes": 2030,
+      "sha256": "8df1d982f7bc200b5362bf56bb4e7dd66d972175b5050a6a4568a5b9815582cc"
+    },
+    {
+      "path": "docs/market-actor-behavior-ontology.md",
+      "bytes": 2570,
+      "sha256": "fa26db4cadd7b223006f3402873870a8d0a8d1ce899ea04b730c90ee2fd0e9f9"
+    },
+    {
+      "path": "guide_semantic_extensions/actor_attribute_extensions.csv",
+      "bytes": 5197,
+      "sha256": "96901967b4bdc9fafc8e52cc03ee0449e0e395c5134b3a01c36be48666fb6b31"
+    },
+    {
+      "path": "guide_semantic_extensions/actor_object_fit_rules.csv",
+      "bytes": 3581,
+      "sha256": "57af486dd68c3a768ff272e1dde7f6bebde287001b17e38a2474e93489b9b9ff"
+    },
+    {
+      "path": "guide_semantic_extensions/actor_value_extensions.csv",
+      "bytes": 5888,
+      "sha256": "b48ee88c3e750aa59d1692ae6b1f2cfb000ee51cefbeac8ad5f8b4ea94f1d573"
+    },
+    {
+      "path": "guide_semantic_extensions/behavior_concept_extensions.csv",
+      "bytes": 5383,
+      "sha256": "b3792cbebf4bb1e799505b69de2e8ab910fb998fbcc33cb4e167fef5ebecdc1d"
+    },
+    {
+      "path": "guide_semantic_extensions/behavior_object_action_patterns.csv",
+      "bytes": 2121,
+      "sha256": "0bda33cf7ed5272d9d09e08125cfd5162315b3af23001edf49f8238bac970b81"
+    },
+    {
+      "path": "guide_semantic_extensions/behavior_phrase_extensions.csv",
+      "bytes": 2859,
+      "sha256": "8f0895b427864cf4a67027e3aab26e186c1f09398b95b2433c13e6896ab3da0d"
+    },
+    {
+      "path": "guide_semantic_extensions/expanded_actor_attribute_master.csv",
+      "bytes": 9661,
+      "sha256": "bce3f0ef76f876a0b30b5ddbbcf1b90f0faed144ee88024239de294852f26aab"
+    },
+    {
+      "path": "guide_semantic_extensions/expanded_actor_value_taxonomy.csv",
+      "bytes": 11556,
+      "sha256": "a14ae75c57ab2d0e11c6cf25aeb95126c533b49c43be37dc41ba63775ed30ec7"
+    },
+    {
+      "path": "guide_semantic_extensions/expanded_behavior_concept_master.csv",
+      "bytes": 9135,
+      "sha256": "147b5f286fbedd26c2bc28ebab5744ee3c71fa9f913ecacda6da0b0e132c865c"
+    },
+    {
+      "path": "guide_semantic_extensions/expanded_behavior_phrase_map.csv",
+      "bytes": 4333,
+      "sha256": "1dee4a7435d996b9e5f9e7008938e4ca1715a6de8969256fae6f7049869567a3"
+    },
+    {
+      "path": "guide_semantic_extensions/guide_slot_policy.csv",
+      "bytes": 2788,
+      "sha256": "f6fcf6c7e4d9f896b162129eb301f74ac2023d8d8090f76fcef7855836b64d54"
+    },
+    {
+      "path": "guide_semantic_extensions/README.md",
+      "bytes": 2234,
+      "sha256": "55f300171886cf5096be4c6f256539c9e3ae18eb4828005d4801f48023ff08dd"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3420,
+      "sha256": "fe43918e2c3cee71bfe0e12053aa9a82d702e109481695e014840e9e648e1548"
+    },
+    {
+      "path": "reusable_ci_concepts/geusanca_concept_seed.csv",
+      "bytes": 3596,
+      "sha256": "e6e3d1c25f5fa0a0c3450d3dd3ff517956042b4641b93ca11bbb8bc001857166"
+    },
+    {
+      "path": "reusable_ci_concepts/translator_concept_seed.csv",
+      "bytes": 7329,
+      "sha256": "243dd2fe3048e4329c3bbcca4af306199884cd78b5b3e2858d5ba7d7d05e9f25"
+    }
+  ]
+}

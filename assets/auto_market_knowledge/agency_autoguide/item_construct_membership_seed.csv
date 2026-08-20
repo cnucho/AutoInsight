@@ -1,0 +1,12 @@
+item_id,item_label,frame_id,construct_id,measurement_role,strength_hint,year_rule,notes
+Q1901,Purchase intention,longitudinal_signal_frame,intention_stability,core_measure,high,all_years_when_wording_stable,Base desire measure and temporal trend input.
+Q190210,Planned public/luxury tier,premium_market_frame,premium_orientation,core_measure,high,year_specific_label_check,Primary premium/luxury intent signal.
+Q191110,Second-choice public/luxury tier,premium_market_frame,premium_orientation,supporting_measure,medium,year_specific_label_check,Captures premium openness beyond first choice.
+Q190208,Planned domestic/import status,premium_market_frame,premium_orientation,supporting_measure,medium,year_specific_label_check,Import intent can support premium frame but is not equivalent to luxury.
+Q190202,Planned vehicle class,family_practicality_frame,safety_expectation,proxy_measure,low,segment_definition_check,"SUV/MPV preference can proxy family practicality, not direct safety."
+Q190204,Planned body type,family_practicality_frame,safety_expectation,proxy_measure,low,body_type_definition_check,Body type contributes to practicality frame.
+DQ05,Housing type,powertrain_transition_frame,ev_readiness,proxy_measure,medium,all_years_when_available,"Housing helps infer charging feasibility, with caution."
+DQ0801,Personal income,affordability_frame,value_constraint,proxy_measure,medium,inflation_sensitive,Use internally; prefer explicit budget in guide flows.
+DEMO09,Region,powertrain_transition_frame,ev_readiness,context_measure,low,region_code_check,Region can shape EV infrastructure context.
+average_intention_score_cat,Average intention score,longitudinal_signal_frame,intention_stability,derived_score,high,requires_panel_history,Derived temporal construct score.
+intention_variability_cat,Intention variability,longitudinal_signal_frame,intention_stability,derived_score,high,requires_panel_history,Separates stable demand from volatile intent.

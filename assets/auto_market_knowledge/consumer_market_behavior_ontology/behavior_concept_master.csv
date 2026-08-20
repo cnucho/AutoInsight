@@ -1,0 +1,20 @@
+behavior_id,parent_behavior_id,behavior_name,behavior_name_ko,behavior_level,behavior_axis,time_window,polarity,intensity,formal_definition,active_flag,notes
+behavior_relation,,Actor-Object Relation,행위자-대상 관계,0,relation,any,positive,neutral,Top-level superclass for market relationship between actor and vehicle object,1,Root concept
+ownership_state,behavior_relation,Ownership State,보유 상태,1,state,longitudinal,positive,neutral,Superclass for current or prior ownership states,1,Parent of ownership concepts
+owns_currently,ownership_state,Owns Currently,현재 보유중,2,state,current,positive,neutral,Actor currently owns or uses the vehicle,1,Current ownership state
+owns_since_before_current_year,owns_currently,Owns Since Before Current Year,1년 이전부터 보유중,3,state,pre_current_year,positive,neutral,Actor owned the vehicle before the start of the current year and still owns it,1,Longer-standing owner
+newly_acquired_current_year,owns_currently,Newly Acquired Current Year,금년중 신규보유,3,state,current_year,positive,neutral,Actor newly acquired and currently owns the vehicle in the current year,1,Bridges event and state
+purchase_event,behavior_relation,Purchase Event,구매 사건,1,event,transactional,positive,neutral,Superclass for completed purchase events,1,Parent of purchase actions
+purchased_this_year,purchase_event,Purchased This Year,금년중 구매했다,2,event,current_year,positive,high,Actor completed purchase of the vehicle during the current year,1,Observed completed demand
+purchased_within_last_12m,purchase_event,Purchased Within Last 12 Months,최근 12개월 구매,2,event,last_12m,positive,high,Actor completed purchase within rolling twelve months,1,Useful for survey timing normalization
+purchase_intent,behavior_relation,Purchase Intent,구매 의향,1,intent,forward,positive,medium,Superclass for future purchase desire or plan,1,Parent of future demand concepts
+wants_to_purchase,purchase_intent,Wants to Purchase,구매하고 싶다,2,intent,unspecified_future,positive,medium,Actor expresses desire to purchase without fixed timing,1,Broader aspiration
+plans_to_purchase_within_1y,purchase_intent,Plans to Purchase Within 1 Year,1년 이내 구매계획,2,intent,within_1y,positive,high,Actor expects or plans to purchase within one year,1,Core near-term target
+plans_to_purchase_within_3m,plans_to_purchase_within_1y,Plans to Purchase Within 3 Months,3개월 이내 구매계획,3,intent,within_3m,positive,very_high,Actor expects purchase within three months,1,Hot lead concept
+plans_to_purchase_within_6m,plans_to_purchase_within_1y,Plans to Purchase Within 6 Months,6개월 이내 구매계획,3,intent,within_6m,positive,high,Actor expects purchase within six months,1,High-conversion target
+consideration_state,behavior_relation,Consideration State,고려 상태,1,state,shopping_cycle,positive,low,Superclass for active or passive consideration behaviors,1,Parent of shopping-set concepts
+actively_considering,consideration_state,Actively Considering,적극 고려중,2,state,current_cycle,positive,medium,Actor is actively evaluating the vehicle or brand,1,Mid-funnel consideration
+benchmarking,consideration_state,Benchmarking,비교 검토중,2,state,current_cycle,positive,low,Actor uses the object as comparison benchmark in a shopping set,1,Object may not be final choice
+test_drive_experience,consideration_state,Test Drive Experience,시승경험,2,event,last_12m,positive,medium,Actor has test-driven the vehicle in recent shopping process,1,Deeper shopping engagement
+rejection_state,behavior_relation,Rejection State,배제 상태,1,state,current_cycle,negative,medium,Superclass for ruled-out or rejected objects,1,Negative relation concept
+ruled_out,rejection_state,Ruled Out,배제했다,2,state,current_cycle,negative,medium,Actor considered but ruled out the object,1,Can be useful for diagnostics

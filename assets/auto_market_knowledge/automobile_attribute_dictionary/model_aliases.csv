@@ -1,0 +1,58 @@
+alias_id,model_id,alias_name,alias_name_ko,alias_type,source_system,source_code,active_flag,notes
+alias_0001,hyundai_avante,Avante,아반떼,official,,,1,Canonical short form
+alias_0002,hyundai_avante,Elantra,엘란트라,legacy,,,1,Export/legacy name sometimes observed
+alias_0003,hyundai_grandeur,Grandeur,그랜저,official,,,1,Canonical short form
+alias_0004,hyundai_grandeur,Azera,아제라,legacy,,,1,Legacy export name
+alias_0005,hyundai_ioniq5,Ioniq 5,아이오닉 5,official,,,1,Canonical EV name
+alias_0006,hyundai_ioniq6,Ioniq 6,아이오닉 6,official,,,1,Canonical EV name
+alias_0007,kia_k5,K5,K5,official,,,1,Canonical short form
+alias_0008,kia_k8,K8,K8,official,,,1,Canonical short form
+alias_0009,kia_sorento,Sorento,쏘렌토,official,,,1,Canonical model name
+alias_0010,kia_carnival,Carnival,카니발,official,,,1,Canonical model name
+alias_0011,kia_ev3,EV3,EV3,official,,,1,Canonical EV name
+alias_0012,kia_ev6,EV6,EV6,official,,,1,Canonical EV name
+alias_0013,kia_ev9,EV9,EV9,official,,,1,Canonical EV name
+alias_0014,genesis_g70,G70,G70,official,,,1,Canonical short form
+alias_0015,genesis_g80,G80,G80,official,,,1,Canonical short form
+alias_0016,genesis_g80,Genesis G80,제네시스 G80,common,,,1,Full brand plus model name
+alias_0017,genesis_g90,G90,G90,official,,,1,Canonical short form
+alias_0018,genesis_gv60,GV60,GV60,official,,,1,Canonical short form
+alias_0019,genesis_gv70,GV70,GV70,official,,,1,Canonical short form
+alias_0020,genesis_gv80,GV80,GV80,official,,,1,Canonical short form
+alias_0021,kgm_torres,Torres,토레스,official,,,1,Canonical model name
+alias_0022,renault_korea_grand_koleos,Grand Koleos,그랑 콜레오스,official,,,1,Canonical model name
+alias_0023,chevrolet_trax_crossover,Trax Crossover,트랙스 크로스오버,official,,,1,Canonical model name
+alias_0024,tesla_model3,Model 3,모델 3,official,,,1,Canonical Tesla name
+alias_0025,tesla_modely,Model Y,모델 Y,official,,,1,Canonical Tesla name
+alias_0026,bmw_3_series,3 Series,3시리즈,official,,,1,Canonical English series name
+alias_0027,bmw_5_series,5 Series,5시리즈,official,,,1,Canonical English series name
+alias_0028,bmw_5_series,BMW 5 Series,BMW 5시리즈,common,,,1,Full brand plus model name
+alias_0029,bmw_7_series,7 Series,7시리즈,official,,,1,Canonical English series name
+alias_0030,bmw_x3,X3,X3,official,,,1,Canonical model name
+alias_0031,bmw_x5,X5,X5,official,,,1,Canonical model name
+alias_0032,bmw_i5,i5,i5,official,,,1,Canonical EV model name
+alias_0033,mercedes_c_class,C-Class,C클래스,official,,,1,Canonical model name
+alias_0034,mercedes_e_class,E-Class,E클래스,official,,,1,Canonical model name
+alias_0035,mercedes_e_class,Mercedes E-Class,벤츠 E클래스,common,,,1,Common market name
+alias_0036,mercedes_s_class,S-Class,S클래스,official,,,1,Canonical model name
+alias_0037,mercedes_glc,GLC,GLC,official,,,1,Canonical model name
+alias_0038,mercedes_gle,GLE,GLE,official,,,1,Canonical model name
+alias_0039,mercedes_eqe_suv,EQE SUV,EQE SUV,official,,,1,Canonical EV SUV name
+alias_0040,audi_a6,A6,A6,official,,,1,Canonical model name
+alias_0041,audi_q5,Q5,Q5,official,,,1,Canonical model name
+alias_0042,audi_q8_etron,Q8 e-tron,Q8 e-트론,official,,,1,Canonical model name
+alias_0043,lexus_es,ES,ES,official,,,1,Canonical model name
+alias_0044,lexus_rx,RX,RX,official,,,1,Canonical model name
+alias_0045,toyota_camry,Camry,캠리,official,,,1,Canonical model name
+alias_0046,toyota_rav4,RAV4,RAV4,official,,,1,Canonical model name
+alias_0047,honda_cr_v,CR-V,CR-V,official,,,1,Canonical model name
+alias_0048,volvo_xc60,XC60,XC60,official,,,1,Canonical model name
+alias_0049,volvo_xc90,XC90,XC90,official,,,1,Canonical model name
+alias_0050,volvo_ex30,EX30,EX30,official,,,1,Canonical model name
+alias_0051,volkswagen_tiguan,Tiguan,티구안,official,,,1,Canonical model name
+alias_0052,volkswagen_id4,ID.4,ID.4,official,,,1,Canonical model name
+alias_0053,porsche_cayenne,Cayenne,카이엔,official,,,1,Canonical model name
+alias_0054,porsche_taycan,Taycan,타이칸,official,,,1,Canonical model name
+alias_0055,land_rover_defender,Defender,디펜더,official,,,1,Canonical model name
+alias_0056,land_rover_range_rover,Range Rover,레인지로버,official,,,1,Canonical model name
+alias_0057,mini_countryman,Countryman,컨트리맨,official,,,1,Canonical model name

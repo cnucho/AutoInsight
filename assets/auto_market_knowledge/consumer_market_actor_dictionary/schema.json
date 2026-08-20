@@ -1,0 +1,34 @@
+{
+  "entities": {
+    "actor_attribute_master": {
+      "primary_key": "attribute_id",
+      "fields": [
+        "attribute_id",
+        "attribute_name",
+        "attribute_name_ko",
+        "attribute_group",
+        "data_type",
+        "ontology_role",
+        "comparable_flag",
+        "hierarchical_flag",
+        "description",
+        "example_values",
+        "notes"
+      ]
+    },
+    "actor_value_taxonomy": {
+      "primary_key": "value_id",
+      "fields": [
+        "value_id",
+        "attribute_id",
+        "parent_value_id",
+        "value_name",
+        "value_name_ko",
+        "value_type",
+        "sort_order",
+        "active_flag",
+        "notes"
+      ]
+    }
+  }
+}

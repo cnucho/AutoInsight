@@ -1,0 +1,43 @@
+concept_id,local_layer,local_entity,local_id_or_field,mapping_strength,use_scope,notes
+purchase_intent,behavior,behavior_concept_master,purchase_intent,exact,agency_autoguide,Translator concept is the parent behavior concept.
+purchase_plan,behavior,behavior_concept_master,plans_to_purchase_within_1y,close,agency_autoguide,Near-term plan is the operational purchase-plan target.
+actual_purchase,behavior,behavior_concept_master,purchase_event,exact,modeling,Ground truth purchase event superclass.
+brand_consideration,behavior,behavior_concept_master,actively_considering,close,agency_autoguide,Consideration concept maps to active shopping state.
+brand_usage,behavior,behavior_concept_master,owns_currently,close,agency_autoguide,Usage/ownership relation for current vehicle context.
+consumer_search_behavior,behavior,behavior_concept_master,benchmarking,close,autoguide,Search behavior often appears as active benchmarking.
+age_group,actor,actor_attribute_master,age_band,exact,modeling,Auto package uses age_band as the local actor attribute.
+gender,actor,actor_attribute_master,gender,exact,modeling,Aggregate profile dimension.
+region,actor,actor_attribute_master,region_macro,close,agency,Macro region is the stable local level.
+income_group,actor,actor_attribute_master,household_income_band,close,agency,Auto package uses household income band.
+life_stage,actor,actor_attribute_master,life_stage,exact,agency_autoguide,Core needs segment.
+price_sensitivity,actor,actor_attribute_master,price_sensitivity,exact,agency_autoguide,Actor-side price response attribute.
+customer_experience,actor,actor_attribute_master,main_usage_context,related,autoguide,Usage context captures much of the experience frame.
+channel,actor,actor_attribute_master,digital_research_intensity,related,agency,Channel behavior begins with digital research intensity in this package.
+brand_awareness,object,brand_master,brand_id,schema,agency,Brand-level object identity supports awareness metrics.
+brand_preference,object,brand_master,brand_id,schema,agency,Preference is measured toward brand objects.
+brand_loyalty,object,brand_master,brand_id,schema,agency,Loyalty is measured toward brand objects.
+brand_image,object,brand_master,brand_id,schema,agency,Image is measured toward brand or model objects.
+premium_image,object,model_master,premium_flag,attribute,agency_autoguide,Model and brand premium flags support premium-image logic.
+innovation_image,object,model_master,adas_level,related,agency_autoguide,"Tech signals include ADAS, EV, and charging fields."
+practical_image,object,model_master,family_use_flag,related,agency_autoguide,Family/fleet/commercial flags support practicality logic.
+product_quality,object,model_master,model_id,schema,autoguide,Quality claims require external evidence; dictionary only identifies object.
+safety_perception,object,model_master,adas_level,related,autoguide,"ADAS is a proxy slot, not a safety proof."
+price_satisfaction,object,model_master,price_band,related,agency_autoguide,Price band supports value and fairness discussions.
+price_barrier,object,model_master,price_band,related,agency_autoguide,Price barrier can trigger downshift/used/lease alternatives.
+value_for_money,object,model_master,market_position,related,agency_autoguide,Market position and price band support value framing.
+market_benchmark,object,model_master,competitor_models,related,agency_autoguide,Competitor_models encodes benchmark set candidates.
+driver_model,translator_only,,,concept,modeling,Method concept used by modeling scripts.
+say_do_gap,translator_only,,,concept,modeling,Derived from current intent and future actual purchase.
+key_finding,translator_only,,,concept,agency,Reporting concept.
+business_lever,translator_only,,,concept,agency,Activation concept.
+recommendation_strength,translator_only,,,concept,agency_autoguide,Output-control concept.
+tri_state_desire,behavior,behavior_concept_master,purchase_intent,related,agency_autoguide,Tri-state desire starts from purchase intent and planned object fields.
+tri_state_own_people,actor,actor_attribute_master,ownership_stage,related,agency_autoguide,"Own/people state uses profile, ownership, and household context."
+tri_state_purchased,behavior,behavior_concept_master,purchase_event,related,agency_autoguide,Purchased state maps to linked observed purchase event.
+main_conversion_1y,behavior,behavior_concept_master,purchased_this_year,related,modeling,One-year linked purchase target is the deployment label.
+luxury_conversion_1y,object,model_master,luxury_flag,attribute,modeling,Luxury conversion depends on observed purchase plus luxury/public label.
+brand_prediction_2026,object,brand_master,brand_id,schema,modeling,Brand prediction classes are canonical brand objects plus OTHER.
+minimal_feature_strategy,translator_only,,,concept,agency_autoguide,Slot economy and explainable deployment principle.
+construct_graph,translator_only,,,concept,agency_autoguide,Longform survey asset knowledge model.
+intention_stability,behavior,behavior_concept_master,purchase_intent,related,modeling,Temporal feature derived from repeated purchase-intention measurements.
+response_recency,actor,actor_attribute_master,purchase_role,related,modeling,"Panel freshness is a respondent-context signal, not a market attribute."

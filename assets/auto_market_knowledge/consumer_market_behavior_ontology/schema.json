@@ -1,0 +1,34 @@
+{
+  "entities": {
+    "behavior_concept_master": {
+      "primary_key": "behavior_id",
+      "fields": [
+        "behavior_id",
+        "parent_behavior_id",
+        "behavior_name",
+        "behavior_name_ko",
+        "behavior_level",
+        "behavior_axis",
+        "time_window",
+        "polarity",
+        "intensity",
+        "formal_definition",
+        "active_flag",
+        "notes"
+      ]
+    },
+    "behavior_phrase_map": {
+      "primary_key": "phrase_id",
+      "fields": [
+        "phrase_id",
+        "behavior_id",
+        "phrase_name",
+        "phrase_name_ko",
+        "phrase_type",
+        "source_context",
+        "active_flag",
+        "notes"
+      ]
+    }
+  }
+}

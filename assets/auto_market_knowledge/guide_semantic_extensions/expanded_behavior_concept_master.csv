@@ -1,0 +1,50 @@
+behavior_id,parent_behavior_id,behavior_name,behavior_name_ko,behavior_level,behavior_axis,time_window,polarity,intensity,formal_definition,active_flag,notes
+behavior_relation,,Actor-Object Relation,행위자-대상 관계,0,relation,any,positive,neutral,Top-level superclass for market relationship between actor and vehicle object,1,Root concept
+ownership_state,behavior_relation,Ownership State,보유 상태,1,state,longitudinal,positive,neutral,Superclass for current or prior ownership states,1,Parent of ownership concepts
+owns_currently,ownership_state,Owns Currently,현재 보유중,2,state,current,positive,neutral,Actor currently owns or uses the vehicle,1,Current ownership state
+owns_since_before_current_year,owns_currently,Owns Since Before Current Year,1년 이전부터 보유중,3,state,pre_current_year,positive,neutral,Actor owned the vehicle before the start of the current year and still owns it,1,Longer-standing owner
+newly_acquired_current_year,owns_currently,Newly Acquired Current Year,금년중 신규보유,3,state,current_year,positive,neutral,Actor newly acquired and currently owns the vehicle in the current year,1,Bridges event and state
+purchase_event,behavior_relation,Purchase Event,구매 사건,1,event,transactional,positive,neutral,Superclass for completed purchase events,1,Parent of purchase actions
+purchased_this_year,purchase_event,Purchased This Year,금년중 구매했다,2,event,current_year,positive,high,Actor completed purchase of the vehicle during the current year,1,Observed completed demand
+purchased_within_last_12m,purchase_event,Purchased Within Last 12 Months,최근 12개월 구매,2,event,last_12m,positive,high,Actor completed purchase within rolling twelve months,1,Useful for survey timing normalization
+purchase_intent,behavior_relation,Purchase Intent,구매 의향,1,intent,forward,positive,medium,Superclass for future purchase desire or plan,1,Parent of future demand concepts
+wants_to_purchase,purchase_intent,Wants to Purchase,구매하고 싶다,2,intent,unspecified_future,positive,medium,Actor expresses desire to purchase without fixed timing,1,Broader aspiration
+plans_to_purchase_within_1y,purchase_intent,Plans to Purchase Within 1 Year,1년 이내 구매계획,2,intent,within_1y,positive,high,Actor expects or plans to purchase within one year,1,Core near-term target
+plans_to_purchase_within_3m,plans_to_purchase_within_1y,Plans to Purchase Within 3 Months,3개월 이내 구매계획,3,intent,within_3m,positive,very_high,Actor expects purchase within three months,1,Hot lead concept
+plans_to_purchase_within_6m,plans_to_purchase_within_1y,Plans to Purchase Within 6 Months,6개월 이내 구매계획,3,intent,within_6m,positive,high,Actor expects purchase within six months,1,High-conversion target
+consideration_state,behavior_relation,Consideration State,고려 상태,1,state,shopping_cycle,positive,low,Superclass for active or passive consideration behaviors,1,Parent of shopping-set concepts
+actively_considering,consideration_state,Actively Considering,적극 고려중,2,state,current_cycle,positive,medium,Actor is actively evaluating the vehicle or brand,1,Mid-funnel consideration
+benchmarking,consideration_state,Benchmarking,비교 검토중,2,state,current_cycle,positive,low,Actor uses the object as comparison benchmark in a shopping set,1,Object may not be final choice
+test_drive_experience,consideration_state,Test Drive Experience,시승경험,2,event,last_12m,positive,medium,Actor has test-driven the vehicle in recent shopping process,1,Deeper shopping engagement
+rejection_state,behavior_relation,Rejection State,배제 상태,1,state,current_cycle,negative,medium,Superclass for ruled-out or rejected objects,1,Negative relation concept
+ruled_out,rejection_state,Ruled Out,배제했다,2,state,current_cycle,negative,medium,Actor considered but ruled out the object,1,Can be useful for diagnostics
+awareness_state,behavior_relation,Awareness State,Awareness State,1,state,funnel,positive,low,Superclass for knowing or not knowing a vehicle brand or model.,1,Top funnel concept.
+aware_of,awareness_state,Aware Of,Aware Of,2,state,current,positive,low,Actor knows the object exists.,1,Basic awareness.
+unaware_of,awareness_state,Unaware Of,Unaware Of,2,state,current,negative,low,Actor does not know the object exists.,1,Top funnel gap.
+shortlist_state,consideration_state,Shortlist State,Shortlist State,2,state,shopping_cycle,positive,medium,Object is placed in a ranked or unranked shortlist.,1,More specific than broad consideration.
+first_choice,shortlist_state,First Choice,First Choice,3,state,current_cycle,positive,high,Object is the current first choice.,1,Strong preference signal.
+second_choice,shortlist_state,Second Choice,Second Choice,3,state,current_cycle,positive,medium,Object is a backup or second choice.,1,Alternative path signal.
+cross_shopping,benchmarking,Cross Shopping,Cross Shopping,3,event,current_cycle,positive,medium,Actor compares objects across brands segments or powertrains.,1,Competitive-set behavior.
+dealer_engagement,behavior_relation,Dealer Engagement,Dealer Engagement,1,event,shopping_cycle,positive,medium,Superclass for dealer contact quote or visit behaviors.,1,Sales activation bridge.
+requested_quote,dealer_engagement,Requested Quote,Requested Quote,2,event,current_cycle,positive,high,Actor requested a price or purchase quote.,1,High-intent signal.
+visited_dealer,dealer_engagement,Visited Dealer,Visited Dealer,2,event,last_12m,positive,high,Actor visited a dealer or showroom.,1,Offline engagement signal.
+booked_consultation,dealer_engagement,Booked Consultation,Booked Consultation,2,event,near_future,positive,very_high,Actor booked a consultation or appointment.,1,Near-conversion signal.
+lead_state,behavior_relation,Lead State,Lead State,1,state,current,positive,medium,Operational state for campaign or guide prioritization.,1,Derived from intent and engagement.
+cold_lead,lead_state,Cold Lead,Cold Lead,2,state,current,positive,low,Low immediate conversion likelihood.,1,Educate or nurture.
+warm_lead,lead_state,Warm Lead,Warm Lead,2,state,current,positive,medium,Moderate conversion likelihood.,1,Compare and qualify.
+hot_lead,lead_state,Hot Lead,Hot Lead,2,state,current,positive,very_high,High immediate conversion likelihood.,1,Actionable follow-up.
+switching_state,behavior_relation,Switching State,Switching State,1,state,shopping_cycle,neutral,medium,Relationship to keeping or switching from current brand.,1,Conquest and retention frame.
+loyal_to_current_brand,switching_state,Loyal To Current Brand,Loyal To Current Brand,2,state,current,positive,medium,Actor prefers to remain with current brand.,1,Retention signal.
+open_to_switch,switching_state,Open To Switch,Open To Switch,2,state,current_cycle,positive,medium,Actor is open to switching brands.,1,Conquest signal.
+intends_to_switch,switching_state,Intends To Switch,Intends To Switch,2,intent,forward,positive,high,Actor intends to move away from current brand.,1,Strong conquest signal.
+postponed_purchase,purchase_intent,Postponed Purchase,Postponed Purchase,2,state,forward,negative,medium,Actor wants to purchase but has delayed the decision.,1,Barrier diagnosis.
+budget_blocked,postponed_purchase,Budget Blocked,Budget Blocked,3,state,current_cycle,negative,high,Purchase is delayed mainly by budget or affordability.,1,Offer or downshift path.
+charging_blocked,postponed_purchase,Charging Blocked,Charging Blocked,3,state,current_cycle,negative,medium,EV purchase is delayed by charging feasibility.,1,EV barrier path.
+service_network_blocked,postponed_purchase,Service Network Blocked,Service Network Blocked,3,state,current_cycle,negative,medium,Purchase is delayed by service or dealer network concern.,1,Import/premium barrier path.
+financing_behavior,behavior_relation,Financing Behavior,Financing Behavior,1,event,shopping_cycle,positive,medium,Superclass for finance quote loan lease or payment exploration.,1,Offer bridge.
+requested_financing,financing_behavior,Requested Financing,Requested Financing,2,event,current_cycle,positive,high,Actor requested or explored financing terms.,1,High purchase-intent signal.
+lease_interest,financing_behavior,Lease Interest,Lease Interest,2,intent,current_cycle,positive,medium,Actor is interested in lease or subscription-like payment.,1,Payment preference signal.
+recommendation_response,behavior_relation,Recommendation Response,Recommendation Response,1,event,conversation,neutral,medium,How the user responds to guide recommendations.,1,Autoguide conversation state.
+accepts_recommendation,recommendation_response,Accepts Recommendation,Accepts Recommendation,2,event,conversation,positive,high,User accepts a suggested option or next action.,1,Proceed to action.
+asks_for_alternative,recommendation_response,Asks For Alternative,Asks For Alternative,2,event,conversation,neutral,medium,User asks for another option.,1,Broaden or pivot shortlist.
+rejects_recommendation,recommendation_response,Rejects Recommendation,Rejects Recommendation,2,event,conversation,negative,medium,User rejects a suggested option.,1,Capture reason and adjust.

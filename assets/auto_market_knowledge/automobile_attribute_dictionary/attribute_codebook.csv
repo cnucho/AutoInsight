@@ -1,0 +1,72 @@
+field_name,entity,data_type,required,description,example_value
+brand_id,brand_master,string,yes,Stable canonical brand identifier,genesis
+brand_name,brand_master,string,yes,Canonical English brand name,Genesis
+brand_name_ko,brand_master,string,no,Canonical Korean brand name,제네시스
+brand_group,brand_master,string,no,Parent group or business family,Hyundai Motor Group
+origin_country,brand_master,string,no,Brand origin country,Germany
+domestic_import_flag,brand_master,string,no,Domestic or import classification in Korea,import
+premium_flag,brand_master,integer,no,1 if premium-positioned brand,1
+market_status,brand_master,string,no,active/inactive/benchmark_only,active
+service_network_tier,brand_master,string,no,Retail and service footprint tier,mass
+notes,brand_master,string,no,Free-form notes,Premium domestic brand
+model_id,model_master,string,yes,Stable canonical model identifier,genesis_g80
+brand_id,model_master,string,yes,Foreign key to brand_master,genesis
+model_name,model_master,string,yes,Canonical English model name,G80
+model_name_ko,model_master,string,no,Canonical Korean model name,G80
+local_name,model_master,string,no,Common Korea-market display name,더 뉴 G80
+model_family,model_master,string,no,Family grouping if needed,G80
+generation_label,model_master,string,no,Generation or facelift label,RG3
+market_entry_year,model_master,integer,no,Year this nameplate entered the Korea market,2020
+launch_year,model_master,integer,no,Current generation or active major launch year,2023
+discontinue_year,model_master,integer,no,Discontinue year if applicable,
+body_type,model_master,string,no,High-level body style,suv
+body_type_detail,model_master,string,no,More specific body or silhouette,midsize_3row_suv
+segment,model_master,string,no,Market segment,E-segment
+size_class,model_master,string,no,Size class,large
+market_position,model_master,string,no,Mainstream/premium/luxury/performance positioning,premium
+price_band,model_master,string,no,Price positioning band,premium_upper_mid
+price_min_krw_mil,model_master,number,no,Approximate entry price in million KRW,68
+price_max_krw_mil,model_master,number,no,Approximate upper listed price in million KRW,92
+powertrain_class,model_master,string,no,High-level powertrain grouping,ICE_HEV
+fuel_type,model_master,string,no,Fuel type or combined fuel description,gasoline_hev
+ev_flag,model_master,integer,no,1 if EV capable,0
+hybrid_flag,model_master,integer,no,1 if hybrid capable,1
+phev_flag,model_master,integer,no,1 if PHEV capable,0
+ice_flag,model_master,integer,no,1 if ICE capable,1
+domestic_import_flag,model_master,string,no,Domestic or import classification,domestic
+premium_flag,model_master,integer,no,1 if premium-positioned model,1
+luxury_flag,model_master,integer,no,1 if luxury-positioned model,1
+performance_flag,model_master,integer,no,1 if performance-oriented model family,0
+family_use_flag,model_master,integer,no,1 if strong family-use positioning,1
+fleet_use_flag,model_master,integer,no,1 if strong fleet/commercial tendency,0
+executive_use_flag,model_master,integer,no,1 if executive/chauffeur tendency,1
+commercial_flag,model_master,integer,no,1 if mixed passenger-commercial use tendency,0
+drivetrain,model_master,string,no,Drivetrain class,RWD_AWD
+seat_count,model_master,integer,no,Typical seat count,5
+adas_level,model_master,string,no,ADAS sophistication tier,high
+battery_range_class,model_master,string,no,Indicative EV range class if applicable,mid_450_550
+charging_speed_class,model_master,string,no,Indicative fast charging tier,high_200kw_plus
+competitor_models,model_master,string,no,Pipe-separated comparable models,bmw_5_series|mercedes_e_class
+status,model_master,string,no,active/discontinued/benchmark_only,active
+alias_id,model_aliases,string,yes,Stable alias row id,alias_0001
+alias_name,model_aliases,string,yes,Observed alias or variant,G-80
+alias_name_ko,model_aliases,string,no,Observed Korean alias,G80
+alias_type,model_aliases,string,no,official/common/survey_code/legacy/common_misspelling,common
+source_system,model_aliases,string,no,Originating system or source,ci_survey
+source_code,model_aliases,string,no,Source code if coded survey variable,33014
+trim_id,trim_variant_map,string,yes,Stable trim row id,trim_0001
+trim_name,trim_variant_map,string,yes,Trim or variant name,2.5T AWD
+trim_name_ko,trim_variant_map,string,no,Korean trim name,2.5T AWD
+model_year_from,trim_variant_map,integer,no,Start model year,2024
+model_year_to,trim_variant_map,integer,no,End model year,
+powertrain_class,trim_variant_map,string,no,Trim-level powertrain class,EV
+fuel_type,trim_variant_map,string,no,Trim-level fuel type,electric
+drivetrain,trim_variant_map,string,no,Trim-level drivetrain,AWD
+price_band,trim_variant_map,string,no,Trim-level price band,premium_upper_mid
+price_min_krw_mil,trim_variant_map,number,no,Approximate lower price in million KRW,83
+price_max_krw_mil,trim_variant_map,number,no,Approximate upper price in million KRW,92
+battery_range_km,trim_variant_map,number,no,Indicative official range if relevant,475
+charging_speed_class,trim_variant_map,string,no,Indicative fast charging tier,high_200kw_plus
+performance_flag,trim_variant_map,integer,no,1 if performance-oriented trim,0
+active_flag,trim_variant_map,integer,no,1 if active,1
+notes,trim_variant_map,string,no,Free-form notes,Example EV trim row

@@ -1,0 +1,100 @@
+{
+  "entities": {
+    "brand_master": {
+      "primary_key": "brand_id",
+      "fields": [
+        "brand_id",
+        "brand_name",
+        "brand_name_ko",
+        "brand_group",
+        "origin_country",
+        "domestic_import_flag",
+        "premium_flag",
+        "market_status",
+        "service_network_tier",
+        "notes"
+      ]
+    },
+    "model_master": {
+      "primary_key": "model_id",
+      "fields": [
+        "model_id",
+        "brand_id",
+        "model_name",
+        "model_name_ko",
+        "local_name",
+        "model_family",
+        "generation_label",
+        "market_entry_year",
+        "launch_year",
+        "discontinue_year",
+        "body_type",
+        "body_type_detail",
+        "segment",
+        "size_class",
+        "market_position",
+        "price_band",
+        "price_min_krw_mil",
+        "price_max_krw_mil",
+        "powertrain_class",
+        "fuel_type",
+        "ev_flag",
+        "hybrid_flag",
+        "phev_flag",
+        "ice_flag",
+        "domestic_import_flag",
+        "premium_flag",
+        "luxury_flag",
+        "performance_flag",
+        "family_use_flag",
+        "fleet_use_flag",
+        "executive_use_flag",
+        "commercial_flag",
+        "drivetrain",
+        "seat_count",
+        "adas_level",
+        "battery_range_class",
+        "charging_speed_class",
+        "competitor_models",
+        "status",
+        "notes"
+      ]
+    },
+    "model_aliases": {
+      "primary_key": "alias_id",
+      "fields": [
+        "alias_id",
+        "model_id",
+        "alias_name",
+        "alias_name_ko",
+        "alias_type",
+        "source_system",
+        "source_code",
+        "active_flag",
+        "notes"
+      ]
+    },
+    "trim_variant_map": {
+      "primary_key": "trim_id",
+      "fields": [
+        "trim_id",
+        "model_id",
+        "trim_name",
+        "trim_name_ko",
+        "model_year_from",
+        "model_year_to",
+        "powertrain_class",
+        "fuel_type",
+        "drivetrain",
+        "price_band",
+        "price_min_krw_mil",
+        "price_max_krw_mil",
+        "battery_range_km",
+        "charging_speed_class",
+        "performance_flag",
+        "active_flag",
+        "notes"
+      ]
+    }
+  }
+}

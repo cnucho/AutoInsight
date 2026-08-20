@@ -1,0 +1,20 @@
+field_name,entity,data_type,required,description,example_value
+attribute_id,actor_attribute_master,string,yes,Stable actor attribute identifier,age_band
+attribute_name,actor_attribute_master,string,yes,Canonical English attribute name,Age Band
+attribute_name_ko,actor_attribute_master,string,no,Canonical Korean attribute name,연령대
+attribute_group,actor_attribute_master,string,no,Broader grouping such as demographic or attitudinal,demographic
+data_type,actor_attribute_master,string,no,Primitive storage type,categorical
+ontology_role,actor_attribute_master,string,no,attribute or concept_taxonomy,attribute
+comparable_flag,actor_attribute_master,integer,no,1 if values are commonly comparable across studies,1
+hierarchical_flag,actor_attribute_master,integer,no,1 if child-parent value structure is useful,1
+description,actor_attribute_master,string,no,Definition of the actor-side attribute,Household income group
+example_values,actor_attribute_master,string,no,Pipe-separated example values,20s|30s|40s
+notes,actor_attribute_master,string,no,Free-form notes,Important for target design
+value_id,actor_value_taxonomy,string,yes,Stable value identifier,age_30s
+attribute_id,actor_value_taxonomy,string,yes,Foreign key to actor_attribute_master,age_band
+parent_value_id,actor_value_taxonomy,string,no,Parent value if hierarchy exists,region_seoul_capital
+value_name,actor_value_taxonomy,string,yes,Canonical English value name,30s
+value_name_ko,actor_value_taxonomy,string,no,Canonical Korean value name,30대
+value_type,actor_value_taxonomy,string,no,Value type such as leaf or ordered_band,ordered_band
+sort_order,actor_value_taxonomy,integer,no,Display or ordering sequence,2
+active_flag,actor_value_taxonomy,integer,no,1 if active value,1

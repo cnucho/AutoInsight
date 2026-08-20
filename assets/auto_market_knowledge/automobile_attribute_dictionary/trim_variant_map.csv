@@ -1,0 +1,31 @@
+trim_id,model_id,trim_name,trim_name_ko,model_year_from,model_year_to,powertrain_class,fuel_type,drivetrain,price_band,price_min_krw_mil,price_max_krw_mil,battery_range_km,charging_speed_class,performance_flag,active_flag,notes
+trim_0001,hyundai_grandeur,2.5 Gasoline Premium,2.5 가솔린 프리미엄,2024,,ICE,gasoline,FWD,upper_mainstream,42,48,,,0,1,Representative domestic large sedan trim
+trim_0002,hyundai_grandeur,1.6 Turbo Hybrid Calligraphy,1.6 터보 하이브리드 캘리그래피,2024,,HEV,gasoline_hev,FWD,upper_mainstream,51,57,,,0,1,Hybrid flagship-oriented trim
+trim_0003,hyundai_ioniq5,Long Range AWD,롱레인지 AWD,2024,,EV,electric,AWD,ev_mainstream,58,65,485,high_200kw_plus,0,1,Representative Korea-market EV trim
+trim_0004,kia_sorento,1.6 Turbo Hybrid Signature,1.6 터보 하이브리드 시그니처,2024,,HEV,gasoline_hev,FWD_AWD,mainstream_family,43,49,,,0,1,High-demand family hybrid trim
+trim_0005,kia_carnival,1.6 Turbo Hybrid 9-Seater,1.6 터보 하이브리드 9인승,2025,,HEV,gasoline_hev,FWD,upper_mainstream_family,40,47,,,0,1,Family and shuttle oriented trim
+trim_0006,kia_ev6,Long Range AWD GT-Line,롱레인지 AWD GT-Line,2025,,EV,electric,AWD,ev_mainstream,66,72,494,high_200kw_plus,0,1,High-spec EV6 trim
+trim_0007,kia_ev6,GT,GT,2025,,EV,electric,AWD,ev_mainstream,77,78,424,high_200kw_plus,1,1,Performance flagship trim
+trim_0008,kia_ev9,Earth AWD 6-Seater,어스 AWD 6인승,2025,,EV,electric,AWD,ev_upper_mainstream,82,87,501,high_200kw_plus,0,1,Family large EV trim
+trim_0009,genesis_g80,2.5T AWD,2.5T AWD,2025,,ICE,gasoline,AWD,premium_upper_mid,63,72,,,0,1,Core Genesis sedan trim
+trim_0010,genesis_g80,Electrified G80,일렉트리파이드 G80,2025,,EV,electric,AWD,premium_ev,83,89,427,mid_100_200kw,0,1,Electric G80 trim
+trim_0011,genesis_gv70,2.5T AWD,2.5T AWD,2025,,ICE,gasoline,AWD,premium_upper_mid,62,73,,,0,1,Core premium SUV trim
+trim_0012,genesis_gv70,Electrified GV70,일렉트리파이드 GV70,2025,,EV,electric,AWD,premium_ev,78,84,423,mid_100_200kw,0,1,Premium EV SUV trim
+trim_0013,tesla_model3,Long Range,롱 레인지,2025,,EV,electric,AWD,premium_ev,60,68,528,high_200kw_plus,0,1,High-demand import EV trim
+trim_0014,tesla_modely,Long Range AWD,롱 레인지 AWD,2025,,EV,electric,AWD,premium_ev,63,71,511,high_200kw_plus,0,1,High-demand import EV crossover trim
+trim_0015,bmw_5_series,520i,520i,2025,,ICE,gasoline,RWD,premium_upper_mid,69,76,,,0,1,Entry executive sedan trim
+trim_0016,bmw_5_series,i5 eDrive40,i5 eDrive40,2025,,EV,electric,RWD,premium_ev,94,105,516,high_200kw_plus,0,1,Executive EV sedan trim
+trim_0017,bmw_x5,xDrive50e,xDrive50e,2025,,PHEV,gasoline_phev,AWD,premium_upper_mid,145,156,,,0,1,Flagship PHEV SUV trim
+trim_0018,mercedes_e_class,E 200 Avantgarde,E 200 아방가르드,2025,,ICE,gasoline,RWD,premium_upper_mid,75,83,,,0,1,Entry E-Class trim
+trim_0019,mercedes_e_class,E 350 e 4MATIC,E 350 e 4MATIC,2025,,PHEV,gasoline_phev,AWD,premium_upper_mid,96,104,,,0,1,PHEV executive trim
+trim_0020,mercedes_gle,GLE 450 4MATIC,GLE 450 4MATIC,2025,,ICE,gasoline,AWD,premium_upper_mid,141,152,,,0,1,Core large premium SUV trim
+trim_0021,mercedes_eqe_suv,EQE 350 4MATIC SUV,EQE 350 4MATIC SUV,2025,,EV,electric,AWD,premium_ev,113,126,471,high_200kw_plus,0,1,Core premium EV SUV trim
+trim_0022,audi_q8_etron,55 quattro,55 콰트로,2025,,EV,electric,AWD,premium_ev,119,131,501,high_200kw_plus,0,1,Large premium EV SUV trim
+trim_0023,lexus_rx,RX 350h,RX 350h,2025,,HEV,gasoline_hev,AWD,premium_upper_mid,111,117,,,0,1,Core hybrid premium SUV trim
+trim_0024,toyota_rav4,RAV4 Hybrid LTD,RAV4 하이브리드 LTD,2025,,HEV,gasoline_hev,AWD,mainstream_family,51,56,,,0,1,Representative import hybrid SUV trim
+trim_0025,volvo_xc90,XC90 Ultra B6,XC90 울트라 B6,2025,,ICE,gasoline_mhev,AWD,premium_upper_mid,96,105,,,0,1,Three-row premium SUV trim
+trim_0026,volvo_ex30,Twin Motor Ultra,트윈 모터 울트라,2025,,EV,electric,AWD,premium_ev,52,55,475,high_200kw_plus,0,1,Compact premium EV trim
+trim_0027,volkswagen_id4,Pro Lite,프로 라이트,2025,,EV,electric,RWD,ev_mainstream,54,57,405,mid_100_200kw,0,1,Representative import EV trim
+trim_0028,porsche_cayenne,Cayenne E-Hybrid,카이엔 E-하이브리드,2025,,PHEV,gasoline_phev,AWD,luxury_performance,150,170,,,1,1,Performance luxury hybrid trim
+trim_0029,porsche_taycan,4S,4S,2025,,EV,electric,AWD,luxury_performance,150,176,454,high_200kw_plus,1,1,Performance luxury EV trim
+trim_0030,land_rover_range_rover,P530 Autobiography,P530 오토바이오그래피,2025,,ICE,gasoline,AWD,luxury_flagship,280,320,,,0,1,Flagship luxury SUV trim

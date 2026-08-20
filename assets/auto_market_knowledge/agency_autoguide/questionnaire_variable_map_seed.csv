@@ -1,0 +1,23 @@
+source_variable,concept_id,layer,canonical_slot,description,source_status
+Q1901,purchase_intent,behavior,purchase_intention_code,Current-wave automobile purchase intention code.,existing_script_reference
+Q190201,brand_consideration,object,planned_brand_1,First planned or intended purchase brand.,existing_script_reference
+Q191101,brand_consideration,object,planned_brand_2,Second planned or intended purchase brand.,existing_script_reference
+Q190202,purchase_plan,object,planned_vehicle_class_1,Primary planned vehicle class or type.,existing_script_reference
+Q191102,purchase_plan,object,planned_vehicle_class_2,Secondary planned vehicle class or type.,existing_script_reference
+Q190208,purchase_plan,object,planned_import_flag_1,Primary planned domestic/import status.,existing_script_reference
+Q191108,purchase_plan,object,planned_import_flag_2,Secondary planned domestic/import status.,existing_script_reference
+Q190210,premium_image,object,planned_luxury_flag_1,Primary planned public/luxury status.,existing_script_reference
+Q191110,premium_image,object,planned_luxury_flag_2,Secondary planned public/luxury status.,existing_script_reference
+B_next1,actual_purchase,behavior,actual_purchase_next_year,Linked next-year observed purchase indicator.,derived_panel
+brand_next1,actual_purchase,object,actual_brand_next_year,Linked next-year observed purchase brand.,derived_panel
+Q01010101,brand_usage,object,current_brand,Current owned vehicle brand code.,existing_script_reference
+Q01010108,brand_usage,object,current_import_flag,Current vehicle domestic/import status.,existing_script_reference
+Q01010110,premium_image,object,current_luxury_flag,Current vehicle public/luxury status.,existing_script_reference
+DEMO01,gender,actor,gender,Respondent gender code.,existing_script_reference
+DEMO02,age_group,actor,age_band,Respondent age band code.,existing_script_reference
+DEMO04,region,actor,region_macro,Respondent macro-region or area code.,existing_script_reference
+DEMO08,income_group,actor,household_income_band,Household income code.,existing_script_reference
+DQ08,income_group,actor,income_detail,Detailed income or affordability-adjacent code.,existing_script_reference
+survey_year_count,response_recency,actor,survey_year_count,Number of observed survey years in the public-use linked dataset.,public_use_app_field
+main_conversion_1y,main_conversion_1y,behavior,linked_purchase_conversion,Public-use linked next-year main purchase conversion.,public_use_app_field
+luxury_conversion_1y,luxury_conversion_1y,object,linked_luxury_conversion,Public-use linked next-year luxury conversion when observed.,public_use_app_field

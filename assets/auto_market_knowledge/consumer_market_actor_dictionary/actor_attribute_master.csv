@@ -1,0 +1,23 @@
+attribute_id,attribute_name,attribute_name_ko,attribute_group,data_type,ontology_role,comparable_flag,hierarchical_flag,description,example_values,notes
+age_band,Age Band,연령대,demographic,categorical,attribute,1,1,Respondent or buyer age grouped for market analysis,20s|30s|40s|50s|60_plus,Core auto-market segmentation attribute
+life_stage,Life Stage,생애주기,demographic,categorical,attribute,1,1,Household or family life stage,solo_young|newly_married|family_with_young_children|empty_nest,Often stronger than age alone
+gender,Gender,성별,demographic,categorical,attribute,1,0,Self-reported gender,male|female,Simple demographic attribute
+region_macro,Macro Region,광역권,geographic,categorical,attribute,1,1,Top-level geography for market comparison,seoul_capital|yeongnam|honam|chungcheong|gangwon_jeju,Useful when exact address is unavailable
+residence_area_type,Residence Area Type,거주지 유형,geographic,categorical,attribute,1,1,Urbanicity and built environment context,metro_core|metro_suburb|regional_city|rural,Important for EV and ownership context
+housing_type,Housing Type,주거형태,geographic,categorical,attribute,1,1,Residential dwelling context,apartment|officetel|detached_house,Relevant for parking and charging feasibility
+household_income_band,Household Income Band,가구소득대,financial,categorical,attribute,1,1,Household income group used for automotive affordability analysis,mid_40_60m|upper_80_120m|high_120m_plus,Can be localized to survey coding
+occupation_cluster,Occupation Cluster,직업군,socioeconomic,categorical,attribute,1,1,Occupation grouped for purchase style and commuting needs,office_professional|self_employed|public_sector,Useful for premium and fleet patterns
+education_level,Education Level,학력,socioeconomic,categorical,attribute,1,1,Highest completed education,high_school|college|graduate,General profile dimension
+household_size,Household Size,가구원수,household,numeric,attribute,1,0,Number of household members,1|2|3|4|5_plus,Strong family-car indicator
+children_presence,Children Presence,자녀동거 여부,household,categorical,attribute,1,1,Whether children live in household,no_children|preschool_child|school_age_child|adult_child,Important for MPV and SUV targeting
+multi_car_household,Multi-car Household,복수차량 보유,household,categorical,attribute,1,0,Whether household operates multiple vehicles,yes|no,Separates replacement vs incremental purchases
+purchase_role,Purchase Role,구매의사 역할,decision,categorical,attribute,1,1,Role in automobile purchase decision,sole_decider|joint_decider|influencer|user_only,Important for targeting communications
+ownership_stage,Ownership Stage,차량보유 단계,mobility,categorical,attribute,1,1,Relationship to current vehicle ownership,non_owner|first_car_owner|replacement_owner|multi_car_owner,Links current state to buying behavior
+annual_mileage_band,Annual Mileage Band,연간주행거리대,mobility,categorical,attribute,1,1,Approximate annual driving usage,under_10k|10_15k|15_20k|20k_plus,Useful for diesel HEV EV economics
+main_usage_context,Main Usage Context,주사용 맥락,mobility,categorical,attribute,1,1,Primary usage context of vehicle,commuting|family_leisure|business|executive_transport,Bridge between actor and behavior
+parking_charging_feasibility,Parking Charging Feasibility,주차충전 여건,mobility,categorical,attribute,1,1,Practical charging accessibility for EV adoption,home_charging_ready|shared_parking_limited|public_only,Key EV propensity signal
+brand_openness,Brand Openness,브랜드 개방성,attitudinal,categorical,attribute,1,1,Willingness to switch across brands,loyal|consider_select_brands|open_to_many,Important in conquest targeting
+powertrain_readiness,Powertrain Readiness,파워트레인 수용성,attitudinal,categorical,attribute,1,1,Acceptance toward EV HEV PHEV or ICE transition,ice_preferring|hybrid_accepting|ev_ready,Key future purchase predictor
+price_sensitivity,Price Sensitivity,가격민감도,attitudinal,categorical,attribute,1,1,Sensitivity to price and incentives,high|medium|low,Important in offer design
+digital_research_intensity,Digital Research Intensity,디지털탐색강도,attitudinal,categorical,attribute,1,1,Degree of online research and content consumption,light|medium|heavy,Useful for media and CRM targeting
+psychographic_type,Psychographic Type,심리유형,psychographic,categorical,concept_taxonomy,0,1,Optional controlled psychographic or MBTI-like typing,mbti_analyst|safety_first_family|status_oriented_progressor,Keep as optional concept layer not hard requirement

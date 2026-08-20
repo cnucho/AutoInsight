@@ -1,0 +1,16 @@
+{
+  "package_name": "automobile_attribute_dictionary",
+  "version": "0.2.0",
+  "description": "Editable Korea-market automobile dictionary covering domestic and imported passenger vehicle lineups used in purchase prediction and guide agents.",
+  "primary_entity": "model",
+  "market_scope": "Korea passenger vehicle market",
+  "maintainer_note": "CSV-first package for analyst editing through the app or spreadsheets.",
+  "files": [
+    "brand_master.csv",
+    "model_master.csv",
+    "model_aliases.csv",
+    "attribute_codebook.csv",
+    "trim_variant_map.csv",
+    "schema.json"
+  ]
+}

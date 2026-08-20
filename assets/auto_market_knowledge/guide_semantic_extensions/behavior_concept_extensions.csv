@@ -1,0 +1,31 @@
+behavior_id,parent_behavior_id,behavior_name,behavior_name_ko,behavior_level,behavior_axis,time_window,polarity,intensity,formal_definition,active_flag,notes
+awareness_state,behavior_relation,Awareness State,Awareness State,1,state,funnel,positive,low,Superclass for knowing or not knowing a vehicle brand or model.,1,Top funnel concept.
+aware_of,awareness_state,Aware Of,Aware Of,2,state,current,positive,low,Actor knows the object exists.,1,Basic awareness.
+unaware_of,awareness_state,Unaware Of,Unaware Of,2,state,current,negative,low,Actor does not know the object exists.,1,Top funnel gap.
+shortlist_state,consideration_state,Shortlist State,Shortlist State,2,state,shopping_cycle,positive,medium,Object is placed in a ranked or unranked shortlist.,1,More specific than broad consideration.
+first_choice,shortlist_state,First Choice,First Choice,3,state,current_cycle,positive,high,Object is the current first choice.,1,Strong preference signal.
+second_choice,shortlist_state,Second Choice,Second Choice,3,state,current_cycle,positive,medium,Object is a backup or second choice.,1,Alternative path signal.
+cross_shopping,benchmarking,Cross Shopping,Cross Shopping,3,event,current_cycle,positive,medium,Actor compares objects across brands segments or powertrains.,1,Competitive-set behavior.
+dealer_engagement,behavior_relation,Dealer Engagement,Dealer Engagement,1,event,shopping_cycle,positive,medium,Superclass for dealer contact quote or visit behaviors.,1,Sales activation bridge.
+requested_quote,dealer_engagement,Requested Quote,Requested Quote,2,event,current_cycle,positive,high,Actor requested a price or purchase quote.,1,High-intent signal.
+visited_dealer,dealer_engagement,Visited Dealer,Visited Dealer,2,event,last_12m,positive,high,Actor visited a dealer or showroom.,1,Offline engagement signal.
+booked_consultation,dealer_engagement,Booked Consultation,Booked Consultation,2,event,near_future,positive,very_high,Actor booked a consultation or appointment.,1,Near-conversion signal.
+lead_state,behavior_relation,Lead State,Lead State,1,state,current,positive,medium,Operational state for campaign or guide prioritization.,1,Derived from intent and engagement.
+cold_lead,lead_state,Cold Lead,Cold Lead,2,state,current,positive,low,Low immediate conversion likelihood.,1,Educate or nurture.
+warm_lead,lead_state,Warm Lead,Warm Lead,2,state,current,positive,medium,Moderate conversion likelihood.,1,Compare and qualify.
+hot_lead,lead_state,Hot Lead,Hot Lead,2,state,current,positive,very_high,High immediate conversion likelihood.,1,Actionable follow-up.
+switching_state,behavior_relation,Switching State,Switching State,1,state,shopping_cycle,neutral,medium,Relationship to keeping or switching from current brand.,1,Conquest and retention frame.
+loyal_to_current_brand,switching_state,Loyal To Current Brand,Loyal To Current Brand,2,state,current,positive,medium,Actor prefers to remain with current brand.,1,Retention signal.
+open_to_switch,switching_state,Open To Switch,Open To Switch,2,state,current_cycle,positive,medium,Actor is open to switching brands.,1,Conquest signal.
+intends_to_switch,switching_state,Intends To Switch,Intends To Switch,2,intent,forward,positive,high,Actor intends to move away from current brand.,1,Strong conquest signal.
+postponed_purchase,purchase_intent,Postponed Purchase,Postponed Purchase,2,state,forward,negative,medium,Actor wants to purchase but has delayed the decision.,1,Barrier diagnosis.
+budget_blocked,postponed_purchase,Budget Blocked,Budget Blocked,3,state,current_cycle,negative,high,Purchase is delayed mainly by budget or affordability.,1,Offer or downshift path.
+charging_blocked,postponed_purchase,Charging Blocked,Charging Blocked,3,state,current_cycle,negative,medium,EV purchase is delayed by charging feasibility.,1,EV barrier path.
+service_network_blocked,postponed_purchase,Service Network Blocked,Service Network Blocked,3,state,current_cycle,negative,medium,Purchase is delayed by service or dealer network concern.,1,Import/premium barrier path.
+financing_behavior,behavior_relation,Financing Behavior,Financing Behavior,1,event,shopping_cycle,positive,medium,Superclass for finance quote loan lease or payment exploration.,1,Offer bridge.
+requested_financing,financing_behavior,Requested Financing,Requested Financing,2,event,current_cycle,positive,high,Actor requested or explored financing terms.,1,High purchase-intent signal.
+lease_interest,financing_behavior,Lease Interest,Lease Interest,2,intent,current_cycle,positive,medium,Actor is interested in lease or subscription-like payment.,1,Payment preference signal.
+recommendation_response,behavior_relation,Recommendation Response,Recommendation Response,1,event,conversation,neutral,medium,How the user responds to guide recommendations.,1,Autoguide conversation state.
+accepts_recommendation,recommendation_response,Accepts Recommendation,Accepts Recommendation,2,event,conversation,positive,high,User accepts a suggested option or next action.,1,Proceed to action.
+asks_for_alternative,recommendation_response,Asks For Alternative,Asks For Alternative,2,event,conversation,neutral,medium,User asks for another option.,1,Broaden or pivot shortlist.
+rejects_recommendation,recommendation_response,Rejects Recommendation,Rejects Recommendation,2,event,conversation,negative,medium,User rejects a suggested option.,1,Capture reason and adjust.

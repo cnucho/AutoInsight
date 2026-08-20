@@ -1,0 +1,17 @@
+field_name,entity,data_type,required,description,example_value
+behavior_id,behavior_concept_master,string,yes,Stable behavior concept identifier,plans_to_purchase_within_1y
+parent_behavior_id,behavior_concept_master,string,no,Parent behavior concept identifier,purchase_intent
+behavior_name,behavior_concept_master,string,yes,Canonical English behavior name,Plans to Purchase Within 1 Year
+behavior_name_ko,behavior_concept_master,string,no,Canonical Korean behavior name,1년 이내 구매계획
+behavior_level,behavior_concept_master,integer,no,Hierarchy depth level,2
+behavior_axis,behavior_concept_master,string,no,State event intent or relation axis,intent
+time_window,behavior_concept_master,string,no,Temporal interpretation of concept,within_1y
+polarity,behavior_concept_master,string,no,Positive or negative relationship polarity,positive
+intensity,behavior_concept_master,string,no,Relative behavioral strength,high
+formal_definition,behavior_concept_master,string,no,Formal semantic definition,Actor expects purchase within one year
+active_flag,behavior_concept_master,integer,no,1 if active concept,1
+phrase_id,behavior_phrase_map,string,yes,Stable phrase mapping id,phrase_0007
+phrase_name,behavior_phrase_map,string,yes,Observed English phrase,plans to buy within one year
+phrase_name_ko,behavior_phrase_map,string,no,Observed Korean phrase,1년 이내 구매계획
+phrase_type,behavior_phrase_map,string,no,normalized_phrase survey_code or colloquial phrase,normalized_phrase
+source_context,behavior_phrase_map,string,no,General source context such as survey or CRM,survey

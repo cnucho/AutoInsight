@@ -1,0 +1,14 @@
+{
+  "package_name": "consumer_market_behavior_ontology",
+  "version": "0.1.0",
+  "description": "Editable behavior and state ontology for Korea automobile market ownership, purchase, intention, and consideration actions.",
+  "primary_entity": "behavior_concept",
+  "market_scope": "Korea automobile market",
+  "maintainer_note": "Behavior-side concept hierarchy for what the actor does or intends to do toward the vehicle object.",
+  "files": [
+    "behavior_concept_master.csv",
+    "behavior_phrase_map.csv",
+    "attribute_codebook.csv",
+    "schema.json"
+  ]
+}

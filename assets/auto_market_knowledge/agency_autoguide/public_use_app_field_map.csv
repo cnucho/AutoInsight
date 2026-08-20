@@ -1,0 +1,19 @@
+app_field,public_use_source_field,concept_id,layer,tri_state,meaning,app_use
+year,year,survey_year,time,context,Survey year.,Tri-state filter and cohort comparison.
+intent,purchase_intention_code,purchase_intent,behavior,desire,New/used purchase intention.,Lead-temperature and conversion modeling.
+segment,top_choice_segment_code,purchase_plan,object,desire,Desired first-choice vehicle segment.,Shortlist and needs inference.
+body,top_choice_body_type_code,practical_image,object,desire,Desired body type.,Lifestyle and usage fit.
+import_status,top_choice_import_status_code,brand_preference,object,desire,Domestic/import status preference.,Domestic/import conquest or defense.
+tier,top_choice_import_tier_code,premium_image,object,desire,Public/luxury tier preference.,Premium path detection.
+second_segment,second_choice_segment_code,purchase_plan,object,desire,Second-choice segment.,Tradeoff and fallback logic.
+second_tier,second_choice_import_tier_code,premium_image,object,desire,Second-choice public/luxury tier.,Premium openness signal.
+family,family_stage_code,life_stage,actor,own_people,Family or household stage.,Family-fit targeting.
+housing,housing_type_code,parking_charging_feasibility,actor,own_people,Housing type.,EV and parking feasibility proxy.
+household_income,household_income_code_dq,income_group,actor,own_people,Household income band.,Internal affordability proxy.
+personal_income,personal_income_code,income_group,actor,own_people,Personal income band.,Internal affordability proxy.
+age,age_group_code,age_group,actor,own_people,Age group.,Aggregate profile segment.
+region,region_code,region,actor,own_people,Region.,Local market context.
+survey_year_count,survey_year_count,response_recency,actor,own_people,Observed survey-year count.,Panel history and signal stability.
+purchased,main_conversion_1y,main_conversion_1y,behavior,purchased,Linked next-year purchase target.,Ground-truth conversion outcome.
+luxury_purchased,luxury_conversion_1y,luxury_conversion_1y,object,purchased,Linked luxury conversion target.,Premium outcome.
+luxury_observed,luxury_conversion_observed_1y,luxury_conversion_1y,object,purchased,Whether luxury conversion label is observed.,Missingness guardrail.

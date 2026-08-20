@@ -1,0 +1,14 @@
+{
+  "package_name": "consumer_market_actor_dictionary",
+  "version": "0.1.0",
+  "description": "Editable consumer and buyer attribute dictionary for Korea automobile market analytics, targeting, and agent grounding.",
+  "primary_entity": "actor_attribute",
+  "market_scope": "Korea automobile market",
+  "maintainer_note": "Actor-side dictionary for who the consumer or buyer is, independent from vehicle object taxonomy.",
+  "files": [
+    "actor_attribute_master.csv",
+    "actor_value_taxonomy.csv",
+    "attribute_codebook.csv",
+    "schema.json"
+  ]
+}

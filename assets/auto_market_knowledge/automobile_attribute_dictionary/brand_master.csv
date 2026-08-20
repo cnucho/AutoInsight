@@ -1,0 +1,19 @@
+brand_id,brand_name,brand_name_ko,brand_group,origin_country,domestic_import_flag,premium_flag,market_status,service_network_tier,notes
+hyundai,Hyundai,현대,Hyundai Motor Group,Korea,domestic,0,active,mass,Core domestic mainstream brand
+kia,Kia,기아,Hyundai Motor Group,Korea,domestic,0,active,mass,Core domestic mainstream brand
+genesis,Genesis,제네시스,Hyundai Motor Group,Korea,domestic,1,active,premium,Domestic premium brand
+kgm,KGM,KGM,KGM Mobility,Korea,domestic,0,active,mass,Former SsangYong
+renault_korea,Renault Korea,르노코리아,Renault Group,Korea,domestic,0,active,mass,Domestic operation with mixed local and global models
+chevrolet,Chevrolet,쉐보레,GM,USA,domestic,0,active,mass,GM Korea passenger vehicle brand
+tesla,Tesla,테슬라,Tesla,USA,import,1,active,digital,Direct-sales EV brand
+bmw,BMW,BMW,BMW Group,Germany,import,1,active,premium,Premium import brand
+mercedes_benz,Mercedes-Benz,메르세데스-벤츠,Mercedes-Benz Group,Germany,import,1,active,premium,Premium import brand
+audi,Audi,아우디,Volkswagen Group,Germany,import,1,active,premium,Premium import brand
+lexus,Lexus,렉서스,Toyota Motor Corporation,Japan,import,1,active,premium,Premium hybrid-led import brand
+toyota,Toyota,토요타,Toyota Motor Corporation,Japan,import,0,active,mass,Mainstream import brand
+honda,Honda,혼다,Honda Motor Co.,Japan,import,0,active,mass,Mainstream import brand
+volvo,Volvo,볼보,Geely Group,Sweden,import,1,active,premium,Premium safety-led import brand
+volkswagen,Volkswagen,폭스바겐,Volkswagen Group,Germany,import,0,active,mass,Mainstream import brand
+porsche,Porsche,포르쉐,Volkswagen Group,Germany,import,1,active,premium,Performance luxury import brand
+mini,MINI,미니,BMW Group,UK,import,1,active,premium,Small premium lifestyle brand
+land_rover,Land Rover,랜드로버,JLR,UK,import,1,active,premium,Premium SUV specialist
